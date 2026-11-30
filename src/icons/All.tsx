@@ -322,6 +322,7 @@ import RocketOutline from './RocketOutline';
 import RocketSolid from './RocketSolid';
 import RulerCombinedOutline from './RulerCombinedOutline';
 import RulerCombinedSolid from './RulerCombinedSolid';
+import ScaleBalancedSolid from './ScaleBalancedSolid';
 import ScaleBalancedOutline from './ScaleBalancedOutline';
 import SearchOutline from './SearchOutline';
 import SearchSolid from './SearchSolid';
@@ -724,6 +725,7 @@ export {
   RocketSolid,
   RulerCombinedOutline,
   RulerCombinedSolid,
+  ScaleBalancedSolid,
   ScaleBalancedOutline,
   SearchOutline,
   SearchSolid,
