@@ -53,6 +53,7 @@ import BarsOutline from './BarsOutline';
 import BatteryFullOutline from './BatteryFullOutline';
 import BatteryFullSolid from './BatteryFullSolid';
 import BellActiveAltSolid from './BellActiveAltSolid';
+import BedOutline from './BedOutline';
 import BellActiveAltOutline from './BellActiveAltOutline';
 import BellActiveOutline from './BellActiveOutline';
 import BellActiveSolid from './BellActiveSolid';
@@ -324,6 +325,7 @@ import RocketOutline from './RocketOutline';
 import RocketSolid from './RocketSolid';
 import RulerCombinedOutline from './RulerCombinedOutline';
 import RulerCombinedSolid from './RulerCombinedSolid';
+import SalePercentSolid from './SalePercentSolid';
 import SalePercentOutline from './SalePercentOutline';
 import ScaleBalancedSolid from './ScaleBalancedSolid';
 import ScaleBalancedOutline from './ScaleBalancedOutline';
@@ -459,6 +461,7 @@ export {
   BatteryFullOutline,
   BatteryFullSolid,
   BellActiveAltSolid,
+  BedOutline,
   BellActiveAltOutline,
   BellActiveOutline,
   BellActiveSolid,
@@ -730,6 +733,7 @@ export {
   RocketSolid,
   RulerCombinedOutline,
   RulerCombinedSolid,
+  SalePercentSolid,
   SalePercentOutline,
   ScaleBalancedSolid,
   ScaleBalancedOutline,
