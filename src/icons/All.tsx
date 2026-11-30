@@ -323,6 +323,8 @@ import RocketSolid from './RocketSolid';
 import RulerCombinedOutline from './RulerCombinedOutline';
 import RulerCombinedSolid from './RulerCombinedSolid';
 import SalePercentOutline from './SalePercentOutline';
+import ScaleBalancedSolid from './ScaleBalancedSolid';
+import ScaleBalancedOutline from './ScaleBalancedOutline';
 import SearchOutline from './SearchOutline';
 import SearchSolid from './SearchSolid';
 import ServerOutline from './ServerOutline';
@@ -725,6 +727,8 @@ export {
   RulerCombinedOutline,
   RulerCombinedSolid,
   SalePercentOutline,
+  ScaleBalancedSolid,
+  ScaleBalancedOutline,
   SearchOutline,
   SearchSolid,
   ServerOutline,
