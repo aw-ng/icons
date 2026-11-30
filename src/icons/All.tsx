@@ -54,6 +54,7 @@ import BatteryFullSolid from './BatteryFullSolid';
 import BellActiveOutline from './BellActiveOutline';
 import BellActiveSolid from './BellActiveSolid';
 import BellOutline from './BellOutline';
+import BellRingOutline from './BellRingOutline';
 import BellSolid from './BellSolid';
 import BitcoinSolid from './BitcoinSolid';
 import BookmarkOutline from './BookmarkOutline';
@@ -452,6 +453,7 @@ export {
   BellActiveOutline,
   BellActiveSolid,
   BellOutline,
+  BellRingOutline,
   BellSolid,
   BitcoinSolid,
   BookmarkOutline,
