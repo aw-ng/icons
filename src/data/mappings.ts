@@ -457,6 +457,7 @@ export const iconsMap: Record<string, string> = {
   'battery-full-solid': BatteryFullSolid,
   'bell-active-outline': BellActiveOutline,
   'bell-active-solid': BellActiveSolid,
+  'bell-active-alt-outline': BellActiveAltOutline,
   'bell-outline': BellOutline,
   'bell-ring-outline': BellRingOutline,
   'bell-ring-solid': BellRingSolid,
