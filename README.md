@@ -129,6 +129,7 @@ export default Avatar;
 | <img src="./src/raw/bars-outline.svg" width="30" alt="bars-outline"> | [bars-outline](./src/icons/BarsOutline.tsx) |
 | <img src="./src/raw/battery-full-outline.svg" width="30" alt="battery-full-outline"> | [battery-full-outline](./src/icons/BatteryFullOutline.tsx) |
 | <img src="./src/raw/battery-full-solid.svg" width="30" alt="battery-full-solid"> | [battery-full-solid](./src/icons/BatteryFullSolid.tsx) |
+| <img src="./src/raw/bell-active-alt-outline.svg" width="30" alt="bell-active-alt-outline"> | [bell-active-alt-outline](./src/icons/BellActiveAltOutline.tsx) |
 | <img src="./src/raw/bell-active-outline.svg" width="30" alt="bell-active-outline"> | [bell-active-outline](./src/icons/BellActiveOutline.tsx) |
 | <img src="./src/raw/bell-active-solid.svg" width="30" alt="bell-active-solid"> | [bell-active-solid](./src/icons/BellActiveSolid.tsx) |
 | <img src="./src/raw/bell-outline.svg" width="30" alt="bell-outline"> | [bell-outline](./src/icons/BellOutline.tsx) |
@@ -400,6 +401,9 @@ export default Avatar;
 | <img src="./src/raw/ruler-combined-outline.svg" width="30" alt="ruler-combined-outline"> | [ruler-combined-outline](./src/icons/RulerCombinedOutline.tsx) |
 | <img src="./src/raw/ruler-combined-solid.svg" width="30" alt="ruler-combined-solid"> | [ruler-combined-solid](./src/icons/RulerCombinedSolid.tsx) |
 | <img src="./src/raw/sale-percent-solid.svg" width="30" alt="sale-percent-solid"> | [sale-percent-solid](./src/icons/SalePercentSolid.tsx) |
+| <img src="./src/raw/sale-percent-outline.svg" width="30" alt="sale-percent-outline"> | [sale-percent-outline](./src/icons/SalePercentOutline.tsx) |
+| <img src="./src/raw/scale-balanced-solid.svg" width="30" alt="scale-balanced-solid"> | [scale-balanced-solid](./src/icons/ScaleBalancedSolid.tsx) |
+| <img src="./src/raw/scale-balanced-outline.svg" width="30" alt="scale-balanced-outline"> | [scale-balanced-outline](./src/icons/ScaleBalancedOutline.tsx) |
 | <img src="./src/raw/search-outline.svg" width="30" alt="search-outline"> | [search-outline](./src/icons/SearchOutline.tsx) |
 | <img src="./src/raw/search-solid.svg" width="30" alt="search-solid"> | [search-solid](./src/icons/SearchSolid.tsx) |
 | <img src="./src/raw/server-outline.svg" width="30" alt="server-outline"> | [server-outline](./src/icons/ServerOutline.tsx) |
