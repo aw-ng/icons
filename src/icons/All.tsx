@@ -322,6 +322,7 @@ import RocketOutline from './RocketOutline';
 import RocketSolid from './RocketSolid';
 import RulerCombinedOutline from './RulerCombinedOutline';
 import RulerCombinedSolid from './RulerCombinedSolid';
+import SalePercentOutline from './SalePercentOutline';
 import SearchOutline from './SearchOutline';
 import SearchSolid from './SearchSolid';
 import ServerOutline from './ServerOutline';
@@ -723,6 +724,7 @@ export {
   RocketSolid,
   RulerCombinedOutline,
   RulerCombinedSolid,
+  SalePercentOutline,
   SearchOutline,
   SearchSolid,
   ServerOutline,
