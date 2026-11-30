@@ -400,6 +400,7 @@ export default Avatar;
 | <img src="./src/raw/rocket-solid.svg" width="30" alt="rocket-solid"> | [rocket-solid](./src/icons/RocketSolid.tsx) |
 | <img src="./src/raw/ruler-combined-outline.svg" width="30" alt="ruler-combined-outline"> | [ruler-combined-outline](./src/icons/RulerCombinedOutline.tsx) |
 | <img src="./src/raw/ruler-combined-solid.svg" width="30" alt="ruler-combined-solid"> | [ruler-combined-solid](./src/icons/RulerCombinedSolid.tsx) |
+| <img src="./src/raw/sale-percent-solid.svg" width="30" alt="sale-percent-solid"> | [sale-percent-solid](./src/icons/SalePercentSolid.tsx) |
 | <img src="./src/raw/sale-percent-outline.svg" width="30" alt="sale-percent-outline"> | [sale-percent-outline](./src/icons/SalePercentOutline.tsx) |
 | <img src="./src/raw/scale-balanced-solid.svg" width="30" alt="scale-balanced-solid"> | [scale-balanced-solid](./src/icons/ScaleBalancedSolid.tsx) |
 | <img src="./src/raw/scale-balanced-outline.svg" width="30" alt="scale-balanced-outline"> | [scale-balanced-outline](./src/icons/ScaleBalancedOutline.tsx) |

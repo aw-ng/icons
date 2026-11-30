@@ -323,6 +323,7 @@ import RocketOutline from './RocketOutline';
 import RocketSolid from './RocketSolid';
 import RulerCombinedOutline from './RulerCombinedOutline';
 import RulerCombinedSolid from './RulerCombinedSolid';
+import SalePercentSolid from './SalePercentSolid';
 import SalePercentOutline from './SalePercentOutline';
 import ScaleBalancedSolid from './ScaleBalancedSolid';
 import ScaleBalancedOutline from './ScaleBalancedOutline';
@@ -728,6 +729,7 @@ export {
   RocketSolid,
   RulerCombinedOutline,
   RulerCombinedSolid,
+  SalePercentSolid,
   SalePercentOutline,
   ScaleBalancedSolid,
   ScaleBalancedOutline,
