@@ -129,9 +129,9 @@ export default Avatar;
 | <img src="./src/raw/bars-outline.svg" width="30" alt="bars-outline"> | [bars-outline](./src/icons/BarsOutline.tsx) |
 | <img src="./src/raw/battery-full-outline.svg" width="30" alt="battery-full-outline"> | [battery-full-outline](./src/icons/BatteryFullOutline.tsx) |
 | <img src="./src/raw/battery-full-solid.svg" width="30" alt="battery-full-solid"> | [battery-full-solid](./src/icons/BatteryFullSolid.tsx) |
+| <img src="./src/raw/bed-outline.svg" width="30" alt="bed-outline"> | [bed-outline](./src/icons/BedOutline.tsx) |
 | <img src="./src/raw/bed-solid.svg" width="30" alt="bed-solid"> | [bed-solid](./src/icons/BedSolid.tsx) |
 | <img src="./src/raw/bell-active-alt-solid.svg" width="30" alt="bell-active-alt-solid"> | [bell-active-alt-solid](./src/icons/BellActiveAltSolid.tsx) |
-| <img src="./src/raw/bed-outline.svg" width="30" alt="bed-outline"> | [bed-outline](./src/icons/BedOutline.tsx) |
 | <img src="./src/raw/bell-active-alt-outline.svg" width="30" alt="bell-active-alt-outline"> | [bell-active-alt-outline](./src/icons/BellActiveAltOutline.tsx) |
 | <img src="./src/raw/bell-active-outline.svg" width="30" alt="bell-active-outline"> | [bell-active-outline](./src/icons/BellActiveOutline.tsx) |
 | <img src="./src/raw/bell-active-solid.svg" width="30" alt="bell-active-solid"> | [bell-active-solid](./src/icons/BellActiveSolid.tsx) |
