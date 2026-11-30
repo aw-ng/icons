@@ -228,6 +228,7 @@ export default Avatar;
 | <img src="./src/raw/cubes-stacked-outline.svg" width="30" alt="cubes-stacked-outline"> | [cubes-stacked-outline](./src/icons/CubesStackedOutline.tsx) |
 | <img src="./src/raw/database-outline.svg" width="30" alt="database-outline"> | [database-outline](./src/icons/DatabaseOutline.tsx) |
 | <img src="./src/raw/database-solid.svg" width="30" alt="database-solid"> | [database-solid](./src/icons/DatabaseSolid.tsx) |
+| <img src="./src/raw/delete-column-outline.svg" width="30" alt="delete-column-outline"> | [delete-column-outline](./src/icons/DeleteColumnOutline.tsx) |
 | <img src="./src/raw/delete-row-outline.svg" width="30" alt="delete-row-outline"> | [delete-row-outline](./src/icons/DeleteRowOutline.tsx) |
 | <img src="./src/raw/delete-table-outline.svg" width="30" alt="delete-table-outline"> | [delete-table-outline](./src/icons/DeleteTableOutline.tsx) |
 | <img src="./src/raw/desktop-pc-outline.svg" width="30" alt="desktop-pc-outline"> | [desktop-pc-outline](./src/icons/DesktopPcOutline.tsx) |
