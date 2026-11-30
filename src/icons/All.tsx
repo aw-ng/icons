@@ -52,6 +52,7 @@ import BarsFromLeftOutline from './BarsFromLeftOutline';
 import BarsOutline from './BarsOutline';
 import BatteryFullOutline from './BatteryFullOutline';
 import BatteryFullSolid from './BatteryFullSolid';
+import BellActiveAltSolid from './BellActiveAltSolid';
 import BedOutline from './BedOutline';
 import BellActiveAltOutline from './BellActiveAltOutline';
 import BellActiveOutline from './BellActiveOutline';
@@ -459,6 +460,7 @@ export {
   BarsOutline,
   BatteryFullOutline,
   BatteryFullSolid,
+  BellActiveAltSolid,
   BedOutline,
   BellActiveAltOutline,
   BellActiveOutline,
