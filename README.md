@@ -340,6 +340,7 @@ export default Avatar;
 | <img src="./src/raw/indent-solid.svg" width="30" alt="indent-solid"> | [indent-solid](./src/icons/IndentSolid.tsx) |
 | <img src="./src/raw/info-circle-outline.svg" width="30" alt="info-circle-outline"> | [info-circle-outline](./src/icons/InfoCircleOutline.tsx) |
 | <img src="./src/raw/info-circle-solid.svg" width="30" alt="info-circle-solid"> | [info-circle-solid](./src/icons/InfoCircleSolid.tsx) |
+| <img src="./src/raw/insert-table-alt-outline.svg" width="30" alt="insert-table-alt-outline"> | [insert-table-alt-outline](./src/icons/InsertTableAltOutline.tsx) |
 | <img src="./src/raw/instagram-solid.svg" width="30" alt="instagram-solid"> | [instagram-solid](./src/icons/InstagramSolid.tsx) |
 | <img src="./src/raw/keyboard-outline.svg" width="30" alt="keyboard-outline"> | [keyboard-outline](./src/icons/KeyboardOutline.tsx) |
 | <img src="./src/raw/keyboard-solid.svg" width="30" alt="keyboard-solid"> | [keyboard-solid](./src/icons/KeyboardSolid.tsx) |
