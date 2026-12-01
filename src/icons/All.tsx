@@ -270,6 +270,7 @@ import KeyboardSolid from './KeyboardSolid';
 import LanguageOutline from './LanguageOutline';
 import LaptopCodeOutline from './LaptopCodeOutline';
 import LaptopCodeSolid from './LaptopCodeSolid';
+import LaptopFileSolid from './LaptopFileSolid';
 import LayersOutline from './LayersOutline';
 import LayersSolid from './LayersSolid';
 import LetterBoldOutline from './LetterBoldOutline';
@@ -688,6 +689,7 @@ export {
   LanguageOutline,
   LaptopCodeOutline,
   LaptopCodeSolid,
+  LaptopFileSolid,
   LayersOutline,
   LayersSolid,
   LetterBoldOutline,
