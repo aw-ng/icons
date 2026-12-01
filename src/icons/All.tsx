@@ -149,6 +149,7 @@ import CubeSolid from './CubeSolid';
 import CubesStackedOutline from './CubesStackedOutline';
 import DatabaseOutline from './DatabaseOutline';
 import DatabaseSolid from './DatabaseSolid';
+import DeleteRowOutline from './DeleteRowOutline';
 import DeleteTableOutline from './DeleteTableOutline';
 import DesktopPcOutline from './DesktopPcOutline';
 import DesktopPcSolid from './DesktopPcSolid';
@@ -563,6 +564,7 @@ export {
   CubesStackedOutline,
   DatabaseOutline,
   DatabaseSolid,
+  DeleteRowOutline,
   DeleteTableOutline,
   DesktopPcOutline,
   DesktopPcSolid,
