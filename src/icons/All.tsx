@@ -319,6 +319,7 @@ import ReceiptOutline from './ReceiptOutline';
 import ReceiptSolid from './ReceiptSolid';
 import RectangleListOutline from './RectangleListOutline';
 import RectangleListSolid from './RectangleListSolid';
+import RedditSolid from './RedditSolid';
 import ReplyAllSolid from './ReplyAllSolid';
 import ReplyOutline from './ReplyOutline';
 import ReplySolid from './ReplySolid';
@@ -728,6 +729,7 @@ export {
   ReceiptSolid,
   RectangleListOutline,
   RectangleListSolid,
+  RedditSolid,
   ReplyAllSolid,
   ReplyOutline,
   ReplySolid,
