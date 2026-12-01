@@ -394,6 +394,7 @@ export default Avatar;
 | <img src="./src/raw/printer-solid.svg" width="30" alt="printer-solid"> | [printer-solid](./src/icons/PrinterSolid.tsx) |
 | <img src="./src/raw/question-circle-outline.svg" width="30" alt="question-circle-outline"> | [question-circle-outline](./src/icons/QuestionCircleOutline.tsx) |
 | <img src="./src/raw/question-circle-solid.svg" width="30" alt="question-circle-solid"> | [question-circle-solid](./src/icons/QuestionCircleSolid.tsx) |
+| <img src="./src/raw/react-solid.svg" width="30" alt="react-solid"> | [react-solid](./src/icons/ReactSolid.tsx) |
 | <img src="./src/raw/receipt-outline.svg" width="30" alt="receipt-outline"> | [receipt-outline](./src/icons/ReceiptOutline.tsx) |
 | <img src="./src/raw/receipt-solid.svg" width="30" alt="receipt-solid"> | [receipt-solid](./src/icons/ReceiptSolid.tsx) |
 | <img src="./src/raw/rectangle-list-outline.svg" width="30" alt="rectangle-list-outline"> | [rectangle-list-outline](./src/icons/RectangleListOutline.tsx) |
