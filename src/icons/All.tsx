@@ -134,6 +134,7 @@ import CloudMeatballOutline from './CloudMeatballOutline';
 import CloudMeatballSolid from './CloudMeatballSolid';
 import CodeBranchOutline from './CodeBranchOutline';
 import CodeBranchSolid from './CodeBranchSolid';
+import CodeForkOutline from './CodeForkOutline';
 import CodeForkSolid from './CodeForkSolid';
 import CodeMergeOutline from './CodeMergeOutline';
 import CodeMergeSolid from './CodeMergeSolid';
@@ -548,6 +549,7 @@ export {
   CloudMeatballSolid,
   CodeBranchOutline,
   CodeBranchSolid,
+  CodeForkOutline,
   CodeForkSolid,
   CodeMergeOutline,
   CodeMergeSolid,
