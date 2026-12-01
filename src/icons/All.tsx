@@ -316,6 +316,7 @@ import PrinterOutline from './PrinterOutline';
 import PrinterSolid from './PrinterSolid';
 import QuestionCircleOutline from './QuestionCircleOutline';
 import QuestionCircleSolid from './QuestionCircleSolid';
+import ReactSolid from './ReactSolid';
 import ReceiptOutline from './ReceiptOutline';
 import ReceiptSolid from './ReceiptSolid';
 import RectangleListOutline from './RectangleListOutline';
@@ -726,6 +727,7 @@ export {
   PrinterOutline,
   QuestionCircleOutline,
   QuestionCircleSolid,
+  ReactSolid,
   ReceiptOutline,
   ReceiptSolid,
   RectangleListOutline,
