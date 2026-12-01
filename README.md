@@ -140,6 +140,7 @@ export default Avatar;
 | <img src="./src/raw/bell-ring-solid.svg" width="30" alt="bell-ring-solid"> | [bell-ring-solid](./src/icons/BellRingSolid.tsx) |
 | <img src="./src/raw/bell-solid.svg" width="30" alt="bell-solid"> | [bell-solid](./src/icons/BellSolid.tsx) |
 | <img src="./src/raw/bitcoin-solid.svg" width="30" alt="bitcoin-solid"> | [bitcoin-solid](./src/icons/BitcoinSolid.tsx) |
+| <img src="./src/raw/blender-phone-outline.svg" width="30" alt="blender-phone-outline"> | [blender-phone-outline](./src/icons/BlenderPhoneOutline.tsx) |
 | <img src="./src/raw/bookmark-outline.svg" width="30" alt="bookmark-outline"> | [bookmark-outline](./src/icons/BookmarkOutline.tsx) |
 | <img src="./src/raw/bookmark-solid.svg" width="30" alt="bookmark-solid"> | [bookmark-solid](./src/icons/BookmarkSolid.tsx) |
 | <img src="./src/raw/book-open-outline.svg" width="30" alt="book-open-outline"> | [book-open-outline](./src/icons/BookOpenOutline.tsx) |
