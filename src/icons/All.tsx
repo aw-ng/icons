@@ -148,6 +148,7 @@ import CubeSolid from './CubeSolid';
 import CubesStackedOutline from './CubesStackedOutline';
 import DatabaseOutline from './DatabaseOutline';
 import DatabaseSolid from './DatabaseSolid';
+import DeleteTableOutline from './DeleteTableOutline';
 import DesktopPcOutline from './DesktopPcOutline';
 import DesktopPcSolid from './DesktopPcSolid';
 import DeviceMobileOutline from './DeviceMobileOutline';
@@ -328,8 +329,8 @@ import RulerCombinedOutline from './RulerCombinedOutline';
 import RulerCombinedSolid from './RulerCombinedSolid';
 import SalePercentSolid from './SalePercentSolid';
 import SalePercentOutline from './SalePercentOutline';
-import ScaleBalancedSolid from './ScaleBalancedSolid';
 import ScaleBalancedOutline from './ScaleBalancedOutline';
+import ScaleBalancedSolid from './ScaleBalancedSolid';
 import SearchOutline from './SearchOutline';
 import SearchSolid from './SearchSolid';
 import ServerOutline from './ServerOutline';
@@ -557,6 +558,7 @@ export {
   CubesStackedOutline,
   DatabaseOutline,
   DatabaseSolid,
+  DeleteTableOutline,
   DesktopPcOutline,
   DesktopPcSolid,
   DeviceMobileOutline,
