@@ -63,6 +63,7 @@ import BellRingOutline from './BellRingOutline';
 import BellRingSolid from './BellRingSolid';
 import BellSolid from './BellSolid';
 import BitcoinSolid from './BitcoinSolid';
+import BlenderPhoneOutline from './BlenderPhoneOutline';
 import BookmarkOutline from './BookmarkOutline';
 import BookmarkSolid from './BookmarkSolid';
 import BookOpenOutline from './BookOpenOutline';
@@ -97,6 +98,7 @@ import CaretRightSolid from './CaretRightSolid';
 import CaretSortOutline from './CaretSortOutline';
 import CaretSortSolid from './CaretSortSolid';
 import CaretUpSolid from './CaretUpSolid';
+import ChalkboardOutline from './ChalkboardOutline';
 import ChartLineUpOutline from './ChartLineUpOutline';
 import ChartMixedDollarSolid from './ChartMixedDollarSolid';
 import ChartOutline from './ChartOutline';
@@ -151,6 +153,7 @@ import CubeSolid from './CubeSolid';
 import CubesStackedOutline from './CubesStackedOutline';
 import DatabaseOutline from './DatabaseOutline';
 import DatabaseSolid from './DatabaseSolid';
+import DeleteColumnOutline from './DeleteColumnOutline';
 import DeleteRowOutline from './DeleteRowOutline';
 import DeleteTableOutline from './DeleteTableOutline';
 import DesktopPcOutline from './DesktopPcOutline';
@@ -264,12 +267,14 @@ import IndentSolid from './IndentSolid';
 import InfoCircleOutline from './InfoCircleOutline';
 import InfoCircleSolid from './InfoCircleSolid';
 import InsertTableAltOutline from './InsertTableAltOutline';
+import InsertTableOutline from './InsertTableOutline';
 import InstagramSolid from './InstagramSolid';
 import KeyboardOutline from './KeyboardOutline';
 import KeyboardSolid from './KeyboardSolid';
 import LanguageOutline from './LanguageOutline';
 import LaptopCodeOutline from './LaptopCodeOutline';
 import LaptopCodeSolid from './LaptopCodeSolid';
+import LaptopFileOutline from './LaptopFileOutline';
 import LaptopFileSolid from './LaptopFileSolid';
 import LayersOutline from './LayersOutline';
 import LayersSolid from './LayersSolid';
@@ -482,6 +487,7 @@ export {
   BellRingSolid,
   BellSolid,
   BitcoinSolid,
+  BlenderPhoneOutline,
   BookmarkOutline,
   BookmarkSolid,
   BookOpenOutline,
@@ -516,6 +522,7 @@ export {
   CaretSortOutline,
   CaretSortSolid,
   CaretUpSolid,
+  ChalkboardOutline,
   ChartLineUpOutline,
   ChartMixedDollarSolid,
   ChartOutline,
@@ -570,6 +577,7 @@ export {
   CubesStackedOutline,
   DatabaseOutline,
   DatabaseSolid,
+  DeleteColumnOutline,
   DeleteRowOutline,
   DeleteTableOutline,
   DesktopPcOutline,
@@ -683,12 +691,14 @@ export {
   InfoCircleOutline,
   InfoCircleSolid,
   InsertTableAltOutline,
+  InsertTableOutline,
   InstagramSolid,
   KeyboardOutline,
   KeyboardSolid,
   LanguageOutline,
   LaptopCodeOutline,
   LaptopCodeSolid,
+  LaptopFileOutline,
   LaptopFileSolid,
   LayersOutline,
   LayersSolid,
