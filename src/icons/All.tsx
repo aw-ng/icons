@@ -262,6 +262,7 @@ import ImageSolid from './ImageSolid';
 import InboxFullSolid from './InboxFullSolid';
 import InboxOutline from './InboxOutline';
 import InboxSolid from './InboxSolid';
+import IncomingCallOutline from './IncomingCallOutline';
 import IndentOutline from './IndentOutline';
 import IndentSolid from './IndentSolid';
 import InfoCircleOutline from './InfoCircleOutline';
@@ -686,6 +687,7 @@ export {
   InboxFullSolid,
   InboxOutline,
   InboxSolid,
+  IncomingCallOutline,
   IndentOutline,
   IndentSolid,
   InfoCircleOutline,
