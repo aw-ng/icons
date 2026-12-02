@@ -43,6 +43,7 @@ import ArrowUpRightFromSquareSolid from './ArrowUpRightFromSquareSolid';
 import AtomOutline from './AtomOutline';
 import AwardOutline from './AwardOutline';
 import AwardSolid from './AwardSolid';
+import AwsSolid from './AwsSolid';
 import BackwardStepSolid from './BackwardStepSolid';
 import BadgeCheckOutline from './BadgeCheckOutline';
 import BadgeCheckSolid from './BadgeCheckSolid';
@@ -472,6 +473,7 @@ export {
   AtomOutline,
   AwardOutline,
   AwardSolid,
+  AwsSolid,
   BackwardStepSolid,
   BadgeCheckOutline,
   BadgeCheckSolid,
