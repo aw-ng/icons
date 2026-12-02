@@ -356,6 +356,7 @@ export default Avatar;
 | <img src="./src/raw/laptop-code-solid.svg" width="30" alt="laptop-code-solid"> | [laptop-code-solid](./src/icons/LaptopCodeSolid.tsx) |
 | <img src="./src/raw/laptop-file-outline.svg" width="30" alt="laptop-file-outline"> | [laptop-file-outline](./src/icons/LaptopFileOutline.tsx) |
 | <img src="./src/raw/laptop-file-solid.svg" width="30" alt="laptop-file-solid"> | [laptop-file-solid](./src/icons/LaptopFileSolid.tsx) |
+| <img src="./src/raw/laravel-solid.svg" width="30" alt="laravel-solid"> | [laravel-solid](./src/icons/LaravelSolid.tsx) |
 | <img src="./src/raw/layers-outline.svg" width="30" alt="layers-outline"> | [layers-outline](./src/icons/LayersOutline.tsx) |
 | <img src="./src/raw/layers-solid.svg" width="30" alt="layers-solid"> | [layers-solid](./src/icons/LayersSolid.tsx) |
 | <img src="./src/raw/letter-bold-outline.svg" width="30" alt="letter-bold-outline"> | [letter-bold-outline](./src/icons/LetterBoldOutline.tsx) |
