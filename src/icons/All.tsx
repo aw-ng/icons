@@ -64,6 +64,7 @@ import BellRingSolid from './BellRingSolid';
 import BellSolid from './BellSolid';
 import BitcoinSolid from './BitcoinSolid';
 import BlenderPhoneOutline from './BlenderPhoneOutline';
+import BlenderPhoneSolid from './BlenderPhoneSolid';
 import BookmarkOutline from './BookmarkOutline';
 import BookmarkSolid from './BookmarkSolid';
 import BookOpenOutline from './BookOpenOutline';
@@ -493,6 +494,7 @@ export {
   BellSolid,
   BitcoinSolid,
   BlenderPhoneOutline,
+  BlenderPhoneSolid,
   BookmarkOutline,
   BookmarkSolid,
   BookOpenOutline,

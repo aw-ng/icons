@@ -120,6 +120,7 @@ export default Avatar;
 | <img src="./src/raw/atom-outline.svg" width="30" alt="atom-outline"> | [atom-outline](./src/icons/AtomOutline.tsx) |
 | <img src="./src/raw/award-outline.svg" width="30" alt="award-outline"> | [award-outline](./src/icons/AwardOutline.tsx) |
 | <img src="./src/raw/award-solid.svg" width="30" alt="award-solid"> | [award-solid](./src/icons/AwardSolid.tsx) |
+| <img src="./src/raw/aws-solid.svg" width="30" alt="aws-solid"> | [aws-solid](./src/icons/AwsSolid.tsx) |
 | <img src="./src/raw/backward-step-solid.svg" width="30" alt="backward-step-solid"> | [backward-step-solid](./src/icons/BackwardStepSolid.tsx) |
 | <img src="./src/raw/badge-check-outline.svg" width="30" alt="badge-check-outline"> | [badge-check-outline](./src/icons/BadgeCheckOutline.tsx) |
 | <img src="./src/raw/badge-check-solid.svg" width="30" alt="badge-check-solid"> | [badge-check-solid](./src/icons/BadgeCheckSolid.tsx) |
@@ -141,6 +142,7 @@ export default Avatar;
 | <img src="./src/raw/bell-solid.svg" width="30" alt="bell-solid"> | [bell-solid](./src/icons/BellSolid.tsx) |
 | <img src="./src/raw/bitcoin-solid.svg" width="30" alt="bitcoin-solid"> | [bitcoin-solid](./src/icons/BitcoinSolid.tsx) |
 | <img src="./src/raw/blender-phone-outline.svg" width="30" alt="blender-phone-outline"> | [blender-phone-outline](./src/icons/BlenderPhoneOutline.tsx) |
+| <img src="./src/raw/blender-phone-solid.svg" width="30" alt="blender-phone-solid"> | [blender-phone-solid](./src/icons/BlenderPhoneSolid.tsx) |
 | <img src="./src/raw/bookmark-outline.svg" width="30" alt="bookmark-outline"> | [bookmark-outline](./src/icons/BookmarkOutline.tsx) |
 | <img src="./src/raw/bookmark-solid.svg" width="30" alt="bookmark-solid"> | [bookmark-solid](./src/icons/BookmarkSolid.tsx) |
 | <img src="./src/raw/book-open-outline.svg" width="30" alt="book-open-outline"> | [book-open-outline](./src/icons/BookOpenOutline.tsx) |
