@@ -99,6 +99,7 @@ import CaretSortOutline from './CaretSortOutline';
 import CaretSortSolid from './CaretSortSolid';
 import CaretUpSolid from './CaretUpSolid';
 import ChalkboardOutline from './ChalkboardOutline';
+import ChalkboardSolid from './ChalkboardSolid';
 import ChartLineUpOutline from './ChartLineUpOutline';
 import ChartMixedDollarSolid from './ChartMixedDollarSolid';
 import ChartOutline from './ChartOutline';
@@ -525,6 +526,7 @@ export {
   CaretSortSolid,
   CaretUpSolid,
   ChalkboardOutline,
+  ChalkboardSolid,
   ChartLineUpOutline,
   ChartMixedDollarSolid,
   ChartOutline,
