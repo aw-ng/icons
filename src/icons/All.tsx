@@ -277,6 +277,7 @@ import LaptopCodeOutline from './LaptopCodeOutline';
 import LaptopCodeSolid from './LaptopCodeSolid';
 import LaptopFileOutline from './LaptopFileOutline';
 import LaptopFileSolid from './LaptopFileSolid';
+import LaravelSolid from './LaravelSolid';
 import LayersOutline from './LayersOutline';
 import LayersSolid from './LayersSolid';
 import LetterBoldOutline from './LetterBoldOutline';
@@ -702,6 +703,7 @@ export {
   LaptopCodeSolid,
   LaptopFileOutline,
   LaptopFileSolid,
+  LaravelSolid,
   LayersOutline,
   LayersSolid,
   LetterBoldOutline,
