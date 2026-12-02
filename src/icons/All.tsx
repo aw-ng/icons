@@ -267,6 +267,7 @@ import IndentOutline from './IndentOutline';
 import IndentSolid from './IndentSolid';
 import InfoCircleOutline from './InfoCircleOutline';
 import InfoCircleSolid from './InfoCircleSolid';
+import InsertRowBeforeOutline from './InsertRowBeforeOutline';
 import InsertRowAfterOutline from './InsertRowAfterOutline';
 import InsertTableAltOutline from './InsertTableAltOutline';
 import InsertTableOutline from './InsertTableOutline';
@@ -693,6 +694,7 @@ export {
   IndentSolid,
   InfoCircleOutline,
   InfoCircleSolid,
+  InsertRowBeforeOutline,
   InsertRowAfterOutline,
   InsertTableAltOutline,
   InsertTableOutline,
