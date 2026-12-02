@@ -104,6 +104,7 @@ import CameraPhoneOutline from './CameraPhoneOutline';
 import CameraPhoneSolid from './CameraPhoneSolid';
 import CameraPhotoOutline from './CameraPhotoOutline';
 import CameraPhotoSolid from './CameraPhotoSolid';
+import CandyCaneSolid from './CandyCaneSolid';
 import CaretDownSolid from './CaretDownSolid';
 import CaretLeftSolid from './CaretLeftSolid';
 import CaretRightSolid from './CaretRightSolid';
@@ -552,6 +553,7 @@ export {
   CameraPhoneSolid,
   CameraPhotoOutline,
   CameraPhotoSolid,
+  CandyCaneSolid,
   CaretDownSolid,
   CaretLeftSolid,
   CaretRightSolid,
