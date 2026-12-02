@@ -78,6 +78,7 @@ import BookOpenSolid from './BookOpenSolid';
 import BookOutline from './BookOutline';
 import BookSolid from './BookSolid';
 import BoothCurtainSolid from './BoothCurtainSolid';
+import BrainSolid from './BrainSolid';
 import BriefcaseOutline from './BriefcaseOutline';
 import BriefcaseSolid from './BriefcaseSolid';
 import BugOutline from './BugOutline';
@@ -517,6 +518,7 @@ export {
   BookOutline,
   BookSolid,
   BoothCurtainSolid,
+  BrainSolid,
   BriefcaseOutline,
   BriefcaseSolid,
   BugOutline,
