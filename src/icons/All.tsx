@@ -45,6 +45,7 @@ import AwardOutline from './AwardOutline';
 import AwardSolid from './AwardSolid';
 import AwsSolid from './AwsSolid';
 import BackwardStepSolid from './BackwardStepSolid';
+import BaconOutline from './BaconOutline';
 import BaconSolid from './BaconSolid';
 import BadgeCheckOutline from './BadgeCheckOutline';
 import BadgeCheckSolid from './BadgeCheckSolid';
@@ -487,6 +488,7 @@ export {
   AwardSolid,
   AwsSolid,
   BackwardStepSolid,
+  BaconOutline,
   BaconSolid,
   BadgeCheckOutline,
   BadgeCheckSolid,
