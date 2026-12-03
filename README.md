@@ -150,6 +150,7 @@ export default Avatar;
 | <img src="./src/raw/bookmark-outline.svg" width="30" alt="bookmark-outline"> | [bookmark-outline](./src/icons/BookmarkOutline.tsx) |
 | <img src="./src/raw/bookmark-solid.svg" width="30" alt="bookmark-solid"> | [bookmark-solid](./src/icons/BookmarkSolid.tsx) |
 | <img src="./src/raw/bowl-food-outline.svg" width="30" alt="bowl-food-outline"> | [bowl-food-outline](./src/icons/BowlFoodOutline.tsx) |
+| <img src="./src/raw/bowl-food-solid.svg" width="30" alt="bowl-food-solid"> | [bowl-food-solid](./src/icons/BowlFoodSolid.tsx) |
 | <img src="./src/raw/book-open-outline.svg" width="30" alt="book-open-outline"> | [book-open-outline](./src/icons/BookOpenOutline.tsx) |
 | <img src="./src/raw/book-open-reader-outline.svg" width="30" alt="book-open-reader-outline"> | [book-open-reader-outline](./src/icons/BookOpenReaderOutline.tsx) |
 | <img src="./src/raw/book-open-reader-solid.svg" width="30" alt="book-open-reader-solid"> | [book-open-reader-solid](./src/icons/BookOpenReaderSolid.tsx) |
