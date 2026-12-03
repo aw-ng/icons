@@ -73,6 +73,7 @@ import BoneSolid from './BoneSolid';
 import BookmarkOutline from './BookmarkOutline';
 import BookmarkSolid from './BookmarkSolid';
 import BowlFoodOutline from './BowlFoodOutline';
+import BowlFoodSolid from './BowlFoodSolid';
 import BookOpenOutline from './BookOpenOutline';
 import BookOpenReaderOutline from './BookOpenReaderOutline';
 import BookOpenReaderSolid from './BookOpenReaderSolid';
@@ -518,6 +519,7 @@ export {
   BookmarkOutline,
   BookmarkSolid,
   BowlFoodOutline,
+  BowlFoodSolid,
   BookOpenOutline,
   BookOpenReaderOutline,
   BookOpenReaderSolid,
