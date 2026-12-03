@@ -56,6 +56,7 @@ import BatteryFullOutline from './BatteryFullOutline';
 import BatteryFullSolid from './BatteryFullSolid';
 import BedOutline from './BedOutline';
 import BedSolid from './BedSolid';
+import BeerMugEmptyOutline from './BeerMugEmptyOutline';
 import BeerMugEmptySolid from './BeerMugEmptySolid';
 import BellActiveAltOutline from './BellActiveAltOutline';
 import BellActiveAltSolid from './BellActiveAltSolid';
@@ -494,6 +495,7 @@ export {
   BatteryFullSolid,
   BedOutline,
   BedSolid,
+  BeerMugEmptyOutline,
   BeerMugEmptySolid,
   BellActiveAltOutline,
   BellActiveAltSolid,

@@ -133,6 +133,7 @@ export default Avatar;
 | <img src="./src/raw/battery-full-solid.svg" width="30" alt="battery-full-solid"> | [battery-full-solid](./src/icons/BatteryFullSolid.tsx) |
 | <img src="./src/raw/bed-outline.svg" width="30" alt="bed-outline"> | [bed-outline](./src/icons/BedOutline.tsx) |
 | <img src="./src/raw/bed-solid.svg" width="30" alt="bed-solid"> | [bed-solid](./src/icons/BedSolid.tsx) |
+| <img src="./src/raw/beer-mug-empty-outline.svg" width="30" alt="beer-mug-empty-outline"> | [beer-mug-empty-outline](./src/icons/BeerMugEmptyOutline.tsx) |
 | <img src="./src/raw/beer-mug-empty-solid.svg" width="30" alt="beer-mug-empty-solid"> | [beer-mug-empty-solid](./src/icons/BeerMugEmptySolid.tsx) |
 | <img src="./src/raw/bell-active-alt-outline.svg" width="30" alt="bell-active-alt-outline"> | [bell-active-alt-outline](./src/icons/BellActiveAltOutline.tsx) |
 | <img src="./src/raw/bell-active-alt-solid.svg" width="30" alt="bell-active-alt-solid"> | [bell-active-alt-solid](./src/icons/BellActiveAltSolid.tsx) |
