@@ -70,6 +70,7 @@ import BlenderPhoneOutline from './BlenderPhoneOutline';
 import BlenderPhoneSolid from './BlenderPhoneSolid';
 import BookmarkOutline from './BookmarkOutline';
 import BookmarkSolid from './BookmarkSolid';
+import BowlFoodOutline from './BowlFoodOutline';
 import BookOpenOutline from './BookOpenOutline';
 import BookOpenReaderOutline from './BookOpenReaderOutline';
 import BookOpenReaderSolid from './BookOpenReaderSolid';
@@ -506,6 +507,7 @@ export {
   BlenderPhoneSolid,
   BookmarkOutline,
   BookmarkSolid,
+  BowlFoodOutline,
   BookOpenOutline,
   BookOpenReaderOutline,
   BookOpenReaderSolid,
