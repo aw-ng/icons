@@ -348,6 +348,7 @@ export default Avatar;
 | <img src="./src/raw/inbox-outline.svg" width="30" alt="inbox-outline"> | [inbox-outline](./src/icons/InboxOutline.tsx) |
 | <img src="./src/raw/inbox-solid.svg" width="30" alt="inbox-solid"> | [inbox-solid](./src/icons/InboxSolid.tsx) |
 | <img src="./src/raw/incoming-call-outline.svg" width="30" alt="incoming-call-outline"> | [incoming-call-outline](./src/icons/IncomingCallOutline.tsx) |
+| <img src="./src/raw/incoming-call-solid.svg" width="30" alt="incoming-call-solid"> | [incoming-call-solid](./src/icons/IncomingCallSolid.tsx) |
 | <img src="./src/raw/indent-outline.svg" width="30" alt="indent-outline"> | [indent-outline](./src/icons/IndentOutline.tsx) |
 | <img src="./src/raw/indent-solid.svg" width="30" alt="indent-solid"> | [indent-solid](./src/icons/IndentSolid.tsx) |
 | <img src="./src/raw/info-circle-outline.svg" width="30" alt="info-circle-outline"> | [info-circle-outline](./src/icons/InfoCircleOutline.tsx) |
