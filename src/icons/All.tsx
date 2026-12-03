@@ -158,6 +158,7 @@ import ComputerSpeakerOutline from './ComputerSpeakerOutline';
 import ComputerSpeakerSolid from './ComputerSpeakerSolid';
 import CreditCardOutline from './CreditCardOutline';
 import CreditCardSolid from './CreditCardSolid';
+import CssSolid from './CssSolid';
 import CubeSolid from './CubeSolid';
 import CubesStackedOutline from './CubesStackedOutline';
 import DatabaseOutline from './DatabaseOutline';
@@ -597,6 +598,7 @@ export {
   ComputerSpeakerSolid,
   CreditCardOutline,
   CreditCardSolid,
+  CssSolid,
   CubeSolid,
   CubesStackedOutline,
   DatabaseOutline,
