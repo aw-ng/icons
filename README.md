@@ -235,6 +235,7 @@ export default Avatar;
 | <img src="./src/raw/computer-speaker-solid.svg" width="30" alt="computer-speaker-solid"> | [computer-speaker-solid](./src/icons/ComputerSpeakerSolid.tsx) |
 | <img src="./src/raw/credit-card-outline.svg" width="30" alt="credit-card-outline"> | [credit-card-outline](./src/icons/CreditCardOutline.tsx) |
 | <img src="./src/raw/credit-card-solid.svg" width="30" alt="credit-card-solid"> | [credit-card-solid](./src/icons/CreditCardSolid.tsx) |
+| <img src="./src/raw/css-solid.svg" width="30" alt="css-solid"> | [css-solid](./src/icons/CssSolid.tsx) |
 | <img src="./src/raw/cube-solid.svg" width="30" alt="cube-solid"> | [cube-solid](./src/icons/CubeSolid.tsx) |
 | <img src="./src/raw/cubes-stacked-outline.svg" width="30" alt="cubes-stacked-outline"> | [cubes-stacked-outline](./src/icons/CubesStackedOutline.tsx) |
 | <img src="./src/raw/database-outline.svg" width="30" alt="database-outline"> | [database-outline](./src/icons/DatabaseOutline.tsx) |
