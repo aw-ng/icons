@@ -243,6 +243,7 @@ import FloppyDiskSolid from './FloppyDiskSolid';
 import FolderOpenOutline from './FolderOpenOutline';
 import FolderOpenSolid from './FolderOpenSolid';
 import FolderOutline from './FolderOutline';
+import FolderPlusSolid from './FolderPlusSolid';
 import FolderSolid from './FolderSolid';
 import FontColorAltSolid from './FontColorAltSolid';
 import ForwardOutline from './ForwardOutline';
@@ -683,6 +684,7 @@ export {
   FolderOpenOutline,
   FolderOpenSolid,
   FolderOutline,
+  FolderPlusSolid,
   FolderSolid,
   FontColorAltSolid,
   ForwardOutline,

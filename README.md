@@ -320,6 +320,7 @@ export default Avatar;
 | <img src="./src/raw/folder-open-outline.svg" width="30" alt="folder-open-outline"> | [folder-open-outline](./src/icons/FolderOpenOutline.tsx) |
 | <img src="./src/raw/folder-open-solid.svg" width="30" alt="folder-open-solid"> | [folder-open-solid](./src/icons/FolderOpenSolid.tsx) |
 | <img src="./src/raw/folder-outline.svg" width="30" alt="folder-outline"> | [folder-outline](./src/icons/FolderOutline.tsx) |
+| <img src="./src/raw/folder-plus-solid.svg" width="30" alt="folder-plus-solid"> | [folder-plus-solid](./src/icons/FolderPlusSolid.tsx) |
 | <img src="./src/raw/folder-solid.svg" width="30" alt="folder-solid"> | [folder-solid](./src/icons/FolderSolid.tsx) |
 | <img src="./src/raw/font-color-alt-solid.svg" width="30" alt="font-color-alt-solid"> | [font-color-alt-solid](./src/icons/FontColorAltSolid.tsx) |
 | <img src="./src/raw/forward-outline.svg" width="30" alt="forward-outline"> | [forward-outline](./src/icons/ForwardOutline.tsx) |
