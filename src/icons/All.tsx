@@ -269,6 +269,7 @@ import HourglassOutline from './HourglassOutline';
 import HourglassSolid from './HourglassSolid';
 import ImageOutline from './ImageOutline';
 import ImageSolid from './ImageSolid';
+import InboxFullOutline from './InboxFullOutline';
 import InboxFullSolid from './InboxFullSolid';
 import InboxOutline from './InboxOutline';
 import InboxSolid from './InboxSolid';
@@ -708,6 +709,7 @@ export {
   HourglassSolid,
   ImageOutline,
   ImageSolid,
+  InboxFullOutline,
   InboxFullSolid,
   InboxOutline,
   InboxSolid,
