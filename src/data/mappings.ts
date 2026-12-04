@@ -868,7 +868,7 @@ export const iconsMap: Record<string, string> = {
   'trash-bin-solid': TrashBinSolid,
   'truck-outline': TruckOutline,
   'truck-solid': TruckSolid,
-  'tshirt-solid': TShirtSolid,
+  't-shirt-solid': TShirtSolid,
   'undo-outline': UndoOutline,
   'upload-outline': UploadOutline,
   'upload-solid': UploadSolid,
