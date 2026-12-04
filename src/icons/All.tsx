@@ -416,6 +416,7 @@ import TrashBinOutline from './TrashBinOutline';
 import TrashBinSolid from './TrashBinSolid';
 import TruckOutline from './TruckOutline';
 import TruckSolid from './TruckSolid';
+import TShirtOutline from './TShirtOutline';
 import UndoOutline from './UndoOutline';
 import UploadOutline from './UploadOutline';
 import UploadSolid from './UploadSolid';
@@ -867,6 +868,7 @@ export {
   TrashBinSolid,
   TruckOutline,
   TruckSolid,
+  TShirtOutline,
   UndoOutline,
   UploadOutline,
   UploadSolid,
