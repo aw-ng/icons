@@ -183,6 +183,7 @@ export default Avatar;
 | <img src="./src/raw/camera-photo-outline.svg" width="30" alt="camera-photo-outline"> | [camera-photo-outline](./src/icons/CameraPhotoOutline.tsx) |
 | <img src="./src/raw/camera-photo-solid.svg" width="30" alt="camera-photo-solid"> | [camera-photo-solid](./src/icons/CameraPhotoSolid.tsx) |
 | <img src="./src/raw/candy-cane-solid.svg" width="30" alt="candy-cane-solid"> | [candy-cane-solid](./src/icons/CandyCaneSolid.tsx) |
+| <img src="./src/raw/caption-solid.svg" width="30" alt="caption-solid"> | [caption-solid](./src/icons/CaptionSolid.tsx) |
 | <img src="./src/raw/caret-down-solid.svg" width="30" alt="caret-down-solid"> | [caret-down-solid](./src/icons/CaretDownSolid.tsx) |
 | <img src="./src/raw/caret-left-solid.svg" width="30" alt="caret-left-solid"> | [caret-left-solid](./src/icons/CaretLeftSolid.tsx) |
 | <img src="./src/raw/caret-right-solid.svg" width="30" alt="caret-right-solid"> | [caret-right-solid](./src/icons/CaretRightSolid.tsx) |
@@ -492,6 +493,7 @@ export default Avatar;
 | <img src="./src/raw/trash-bin-solid.svg" width="30" alt="trash-bin-solid"> | [trash-bin-solid](./src/icons/TrashBinSolid.tsx) |
 | <img src="./src/raw/truck-outline.svg" width="30" alt="truck-outline"> | [truck-outline](./src/icons/TruckOutline.tsx) |
 | <img src="./src/raw/truck-solid.svg" width="30" alt="truck-solid"> | [truck-solid](./src/icons/TruckSolid.tsx) |
+| <img src="./src/raw/t-shirt-outline.svg" width="30" alt="t-shirt-outline"> | [t-shirt-outline](./src/icons/TShirtOutline.tsx) |
 | <img src="./src/raw/t-shirt-solid.svg" width="30" alt="t-shirt-solid"> | [t-shirt-solid](./src/icons/TShirtSolid.tsx) |
 | <img src="./src/raw/undo-outline.svg" width="30" alt="undo-outline"> | [undo-outline](./src/icons/UndoOutline.tsx) |
 | <img src="./src/raw/upload-outline.svg" width="30" alt="upload-outline"> | [upload-outline](./src/icons/UploadOutline.tsx) |

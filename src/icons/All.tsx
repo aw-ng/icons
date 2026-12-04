@@ -106,6 +106,7 @@ import CameraPhoneSolid from './CameraPhoneSolid';
 import CameraPhotoOutline from './CameraPhotoOutline';
 import CameraPhotoSolid from './CameraPhotoSolid';
 import CandyCaneSolid from './CandyCaneSolid';
+import CaptionSolid from './CaptionSolid';
 import CaretDownSolid from './CaretDownSolid';
 import CaretLeftSolid from './CaretLeftSolid';
 import CaretRightSolid from './CaretRightSolid';
@@ -415,6 +416,7 @@ import TrashBinOutline from './TrashBinOutline';
 import TrashBinSolid from './TrashBinSolid';
 import TruckOutline from './TruckOutline';
 import TruckSolid from './TruckSolid';
+import TShirtOutline from './TShirtOutline';
 import TShirtSolid from './TShirtSolid';
 import UndoOutline from './UndoOutline';
 import UploadOutline from './UploadOutline';
@@ -557,6 +559,7 @@ export {
   CameraPhotoOutline,
   CameraPhotoSolid,
   CandyCaneSolid,
+  CaptionSolid,
   CaretDownSolid,
   CaretLeftSolid,
   CaretRightSolid,
@@ -866,6 +869,7 @@ export {
   TrashBinSolid,
   TruckOutline,
   TruckSolid,
+  TShirtOutline,
   TShirtSolid,
   UndoOutline,
   UploadOutline,
