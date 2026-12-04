@@ -114,6 +114,7 @@ import CaretLeftSolid from './CaretLeftSolid';
 import CaretRightSolid from './CaretRightSolid';
 import CaretSortOutline from './CaretSortOutline';
 import CaretSortSolid from './CaretSortSolid';
+import CaretUpOutline from './CaretUpOutline';
 import CaretUpSolid from './CaretUpSolid';
 import ChalkboardOutline from './ChalkboardOutline';
 import ChalkboardSolid from './ChalkboardSolid';
@@ -570,6 +571,7 @@ export {
   CaretRightSolid,
   CaretSortOutline,
   CaretSortSolid,
+  CaretUpOutline,
   CaretUpSolid,
   ChalkboardOutline,
   ChalkboardSolid,
