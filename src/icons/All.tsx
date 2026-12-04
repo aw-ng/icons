@@ -117,6 +117,7 @@ import CaretSortOutline from './CaretSortOutline';
 import CaretSortSolid from './CaretSortSolid';
 import CaretUpOutline from './CaretUpOutline';
 import CaretUpSolid from './CaretUpSolid';
+import CartPlusAltOutline from './CartPlusAltOutline';
 import ChalkboardOutline from './ChalkboardOutline';
 import ChalkboardSolid from './ChalkboardSolid';
 import ChalkboardUserOutline from './ChalkboardUserOutline';
@@ -575,6 +576,7 @@ export {
   CaretSortSolid,
   CaretUpOutline,
   CaretUpSolid,
+  CartPlusAltOutline,
   ChalkboardOutline,
   ChalkboardSolid,
   ChalkboardUserOutline,
