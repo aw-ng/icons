@@ -495,6 +495,7 @@ export default Avatar;
 | <img src="./src/raw/truck-solid.svg" width="30" alt="truck-solid"> | [truck-solid](./src/icons/TruckSolid.tsx) |
 | <img src="./src/raw/t-shirt-outline.svg" width="30" alt="t-shirt-outline"> | [t-shirt-outline](./src/icons/TShirtOutline.tsx) |
 | <img src="./src/raw/t-shirt-solid.svg" width="30" alt="t-shirt-solid"> | [t-shirt-solid](./src/icons/TShirtSolid.tsx) |
+| <img src="./src/raw/twitter-solid.svg" width="30" alt="twitter-solid"> | [twitter-solid](./src/icons/TwitterSolid.tsx) |
 | <img src="./src/raw/undo-outline.svg" width="30" alt="undo-outline"> | [undo-outline](./src/icons/UndoOutline.tsx) |
 | <img src="./src/raw/upload-outline.svg" width="30" alt="upload-outline"> | [upload-outline](./src/icons/UploadOutline.tsx) |
 | <img src="./src/raw/upload-solid.svg" width="30" alt="upload-solid"> | [upload-solid](./src/icons/UploadSolid.tsx) |

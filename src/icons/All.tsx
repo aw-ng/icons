@@ -418,6 +418,7 @@ import TruckOutline from './TruckOutline';
 import TruckSolid from './TruckSolid';
 import TShirtOutline from './TShirtOutline';
 import TShirtSolid from './TShirtSolid';
+import TwitterSolid from './TwitterSolid';
 import UndoOutline from './UndoOutline';
 import UploadOutline from './UploadOutline';
 import UploadSolid from './UploadSolid';
@@ -871,6 +872,7 @@ export {
   TruckSolid,
   TShirtOutline,
   TShirtSolid,
+  TwitterSolid,
   UndoOutline,
   UploadOutline,
   UploadSolid,
