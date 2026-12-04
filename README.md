@@ -204,6 +204,7 @@ export default Avatar;
 | <img src="./src/raw/chalkboard-solid.svg" width="30" alt="chalkboard-solid"> | [chalkboard-solid](./src/icons/ChalkboardSolid.tsx) |
 | <img src="./src/raw/chalkboard-user-outline.svg" width="30" alt="chalkboard-user-outline"> | [chalkboard-user-outline](./src/icons/ChalkboardUserOutline.tsx) |
 | <img src="./src/raw/chalkboard-user-solid.svg" width="30" alt="chalkboard-user-solid"> | [chalkboard-user-solid](./src/icons/ChalkboardUserSolid.tsx) |
+| <img src="./src/raw/champagne-glasses-outline.svg" width="30" alt="champagne-glasses-outline"> | [champagne-glasses-outline](./src/icons/ChampagneGlassesOutline.tsx) |
 | <img src="./src/raw/chart-line-up-outline.svg" width="30" alt="chart-line-up-outline"> | [chart-line-up-outline](./src/icons/ChartLineUpOutline.tsx) |
 | <img src="./src/raw/chart-mixed-dollar-solid.svg" width="30" alt="chart-mixed-dollar-solid"> | [chart-mixed-dollar-solid](./src/icons/ChartMixedDollarSolid.tsx) |
 | <img src="./src/raw/chart-outline.svg" width="30" alt="chart-outline"> | [chart-outline](./src/icons/ChartOutline.tsx) |
