@@ -84,6 +84,7 @@ import BowlFoodOutline from './BowlFoodOutline';
 import BowlFoodSolid from './BowlFoodSolid';
 import BowlRiceSolid from './BowlRiceSolid';
 import BrainSolid from './BrainSolid';
+import BreadSliceSolid from './BreadSliceSolid';
 import BriefcaseOutline from './BriefcaseOutline';
 import BriefcaseSolid from './BriefcaseSolid';
 import BugOutline from './BugOutline';
@@ -538,6 +539,7 @@ export {
   BowlFoodSolid,
   BowlRiceSolid,
   BrainSolid,
+  BreadSliceSolid,
   BriefcaseOutline,
   BriefcaseSolid,
   BugOutline,
