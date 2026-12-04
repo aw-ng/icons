@@ -91,6 +91,7 @@ import BuildingOutline from './BuildingOutline';
 import BuildingSolid from './BuildingSolid';
 import BullhornOutline from './BullhornOutline';
 import BullhornSolid from './BullhornSolid';
+import CakeCandlesSolid from './CakeCandlesSolid';
 import CalendarEditOutline from './CalendarEditOutline';
 import CalendarEditSolid from './CalendarEditSolid';
 import CalendarMonthOutline from './CalendarMonthOutline';
@@ -538,6 +539,7 @@ export {
   BuildingSolid,
   BullhornOutline,
   BullhornSolid,
+  CakeCandlesSolid,
   CalendarEditOutline,
   CalendarEditSolid,
   CalendarMonthOutline,
