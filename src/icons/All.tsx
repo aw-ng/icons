@@ -72,8 +72,6 @@ import BlenderPhoneSolid from './BlenderPhoneSolid';
 import BoneSolid from './BoneSolid';
 import BookmarkOutline from './BookmarkOutline';
 import BookmarkSolid from './BookmarkSolid';
-import BowlFoodOutline from './BowlFoodOutline';
-import BowlFoodSolid from './BowlFoodSolid';
 import BookOpenOutline from './BookOpenOutline';
 import BookOpenReaderOutline from './BookOpenReaderOutline';
 import BookOpenReaderSolid from './BookOpenReaderSolid';
@@ -81,6 +79,9 @@ import BookOpenSolid from './BookOpenSolid';
 import BookOutline from './BookOutline';
 import BookSolid from './BookSolid';
 import BoothCurtainSolid from './BoothCurtainSolid';
+import BowlFoodOutline from './BowlFoodOutline';
+import BowlFoodSolid from './BowlFoodSolid';
+import BowlRiceSolid from './BowlRiceSolid';
 import BrainSolid from './BrainSolid';
 import BriefcaseOutline from './BriefcaseOutline';
 import BriefcaseSolid from './BriefcaseSolid';
@@ -518,8 +519,6 @@ export {
   BoneSolid,
   BookmarkOutline,
   BookmarkSolid,
-  BowlFoodOutline,
-  BowlFoodSolid,
   BookOpenOutline,
   BookOpenReaderOutline,
   BookOpenReaderSolid,
@@ -527,6 +526,9 @@ export {
   BookOutline,
   BookSolid,
   BoothCurtainSolid,
+  BowlFoodOutline,
+  BowlFoodSolid,
+  BowlRiceSolid,
   BrainSolid,
   BriefcaseOutline,
   BriefcaseSolid,
