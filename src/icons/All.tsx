@@ -418,6 +418,7 @@ import ThumbsUpOutline from './ThumbsUpOutline';
 import ThumbsUpSolid from './ThumbsUpSolid';
 import TicketOutline from './TicketOutline';
 import TicketSolid from './TicketSolid';
+import ToolsOutline from './ToolsOutline';
 import TrackingOutline from './TrackingOutline';
 import TrackingSolid from './TrackingSolid';
 import TrashBinOutline from './TrashBinOutline';
@@ -880,6 +881,7 @@ export {
   TableRowSolid,
   TicketOutline,
   TicketSolid,
+  ToolsOutline,
   TrackingOutline,
   TrackingSolid,
   TrashBinOutline,
