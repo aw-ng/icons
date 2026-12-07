@@ -133,6 +133,7 @@ import ChampagneGlassesOutline from './ChampagneGlassesOutline';
 import ChartLineDownOutline from './ChartLineDownOutline';
 import ChartLineUpOutline from './ChartLineUpOutline';
 import ChartMixedDollarSolid from './ChartMixedDollarSolid';
+import ChartMixedOutline from './ChartMixedOutline';
 import ChartOutline from './ChartOutline';
 import ChartPieOutline from './ChartPieOutline';
 import ChartPieSolid from './ChartPieSolid';
@@ -607,6 +608,7 @@ export {
   ChartLineDownOutline,
   ChartLineUpOutline,
   ChartMixedDollarSolid,
+  ChartMixedOutline,
   ChartOutline,
   ChartPieOutline,
   ChartPieSolid,
