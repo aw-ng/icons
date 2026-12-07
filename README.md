@@ -227,6 +227,7 @@ export default Avatar;
 | <img src="./src/raw/chevron-right-outline.svg" width="30" alt="chevron-right-outline"> | [chevron-right-outline](./src/icons/ChevronRightOutline.tsx) |
 | <img src="./src/raw/chevron-sort-outline.svg" width="30" alt="chevron-sort-outline"> | [chevron-sort-outline](./src/icons/ChevronSortOutline.tsx) |
 | <img src="./src/raw/chevron-up-outline.svg" width="30" alt="chevron-up-outline"> | [chevron-up-outline](./src/icons/ChevronUpOutline.tsx) |
+| <img src="./src/raw/circle-minus-outline.svg" width="30" alt="circle-minus-outline"> | [circle-minus-outline](./src/icons/CircleMinusOutline.tsx) |
 | <img src="./src/raw/circle-minus-solid.svg" width="30" alt="circle-minus-solid"> | [circle-minus-solid](./src/icons/CircleMinusSolid.tsx) |
 | <img src="./src/raw/circle-plus-outline.svg" width="30" alt="circle-plus-outline"> | [circle-plus-outline](./src/icons/CirclePlusOutline.tsx) |
 | <img src="./src/raw/circle-plus-solid.svg" width="30" alt="circle-plus-solid"> | [circle-plus-solid](./src/icons/CirclePlusSolid.tsx) |
