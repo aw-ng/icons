@@ -70,6 +70,7 @@ import BellSolid from './BellSolid';
 import BitcoinSolid from './BitcoinSolid';
 import BlenderPhoneOutline from './BlenderPhoneOutline';
 import BlenderPhoneSolid from './BlenderPhoneSolid';
+import BoneOutline from './BoneOutline';
 import BoneSolid from './BoneSolid';
 import BookmarkOutline from './BookmarkOutline';
 import BookmarkSolid from './BookmarkSolid';
@@ -119,6 +120,8 @@ import CaretUpOutline from './CaretUpOutline';
 import CaretUpSolid from './CaretUpSolid';
 import CartPlusAltOutline from './CartPlusAltOutline';
 import CartPlusOutline from './CartPlusOutline';
+import CartSolid from './CartSolid';
+import CashRegisterOutline from './CashRegisterOutline';
 import ChalkboardOutline from './ChalkboardOutline';
 import ChalkboardSolid from './ChalkboardSolid';
 import ChalkboardUserOutline from './ChalkboardUserOutline';
@@ -416,10 +419,12 @@ import ThumbsUpOutline from './ThumbsUpOutline';
 import ThumbsUpSolid from './ThumbsUpSolid';
 import TicketOutline from './TicketOutline';
 import TicketSolid from './TicketSolid';
+import ToolsOutline from './ToolsOutline';
 import TrackingOutline from './TrackingOutline';
 import TrackingSolid from './TrackingSolid';
 import TrashBinOutline from './TrashBinOutline';
 import TrashBinSolid from './TrashBinSolid';
+import TruckClockOutline from './TruckClockOutline';
 import TruckClockSolid from './TruckClockSolid';
 import TruckOutline from './TruckOutline';
 import TruckSolid from './TruckSolid';
@@ -531,6 +536,7 @@ export {
   BitcoinSolid,
   BlenderPhoneOutline,
   BlenderPhoneSolid,
+  BoneOutline,
   BoneSolid,
   BookmarkOutline,
   BookmarkSolid,
@@ -580,6 +586,8 @@ export {
   CaretUpSolid,
   CartPlusAltOutline,
   CartPlusOutline,
+  CartSolid,
+  CashRegisterOutline,
   ChalkboardOutline,
   ChalkboardSolid,
   ChalkboardUserOutline,
@@ -877,10 +885,12 @@ export {
   TableRowSolid,
   TicketOutline,
   TicketSolid,
+  ToolsOutline,
   TrackingOutline,
   TrackingSolid,
   TrashBinOutline,
   TrashBinSolid,
+  TruckClockOutline,
   TruckClockSolid,
   TruckOutline,
   TruckSolid,

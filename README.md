@@ -147,6 +147,7 @@ export default Avatar;
 | <img src="./src/raw/bitcoin-solid.svg" width="30" alt="bitcoin-solid"> | [bitcoin-solid](./src/icons/BitcoinSolid.tsx) |
 | <img src="./src/raw/blender-phone-outline.svg" width="30" alt="blender-phone-outline"> | [blender-phone-outline](./src/icons/BlenderPhoneOutline.tsx) |
 | <img src="./src/raw/blender-phone-solid.svg" width="30" alt="blender-phone-solid"> | [blender-phone-solid](./src/icons/BlenderPhoneSolid.tsx) |
+| <img src="./src/raw/bone-outline.svg" width="30" alt="bone-outline"> | [bone-outline](./src/icons/BoneOutline.tsx) |
 | <img src="./src/raw/bone-solid.svg" width="30" alt="bone-solid"> | [bone-solid](./src/icons/BoneSolid.tsx) |
 | <img src="./src/raw/bookmark-outline.svg" width="30" alt="bookmark-outline"> | [bookmark-outline](./src/icons/BookmarkOutline.tsx) |
 | <img src="./src/raw/bookmark-solid.svg" width="30" alt="bookmark-solid"> | [bookmark-solid](./src/icons/BookmarkSolid.tsx) |
@@ -196,6 +197,8 @@ export default Avatar;
 | <img src="./src/raw/caret-up-solid.svg" width="30" alt="caret-up-solid"> | [caret-up-solid](./src/icons/CaretUpSolid.tsx) |
 | <img src="./src/raw/cart-plus-alt-outline.svg" width="30" alt="cart-plus-alt-outline"> | [cart-plus-alt-outline](./src/icons/CartPlusAltOutline.tsx) |
 | <img src="./src/raw/cart-plus-outline.svg" width="30" alt="cart-plus-outline"> | [cart-plus-outline](./src/icons/CartPlusOutline.tsx) |
+| <img src="./src/raw/cart-solid.svg" width="30" alt="cart-solid"> | [cart-solid](./src/icons/CartSolid.tsx) |
+| <img src="./src/raw/cash-register-outline.svg" width="30" alt="cash-register-outline"> | [cash-register-outline](./src/icons/CashRegisterOutline.tsx) |
 | <img src="./src/raw/chalkboard-outline.svg" width="30" alt="chalkboard-outline"> | [chalkboard-outline](./src/icons/ChalkboardOutline.tsx) |
 | <img src="./src/raw/chalkboard-solid.svg" width="30" alt="chalkboard-solid"> | [chalkboard-solid](./src/icons/ChalkboardSolid.tsx) |
 | <img src="./src/raw/chalkboard-user-outline.svg" width="30" alt="chalkboard-user-outline"> | [chalkboard-user-outline](./src/icons/ChalkboardUserOutline.tsx) |
@@ -493,10 +496,12 @@ export default Avatar;
 | <img src="./src/raw/thumbs-up-solid.svg" width="30" alt="thumbs-up-solid"> | [thumbs-up-solid](./src/icons/ThumbsUpSolid.tsx) |
 | <img src="./src/raw/ticket-outline.svg" width="30" alt="ticket-outline"> | [ticket-outline](./src/icons/TicketOutline.tsx) |
 | <img src="./src/raw/ticket-solid.svg" width="30" alt="ticket-solid"> | [ticket-solid](./src/icons/TicketSolid.tsx) |
+| <img src="./src/raw/tools-outline.svg" width="30" alt="tools-outline"> | [tools-outline](./src/icons/ToolsOutline.tsx) |
 | <img src="./src/raw/tracking-outline.svg" width="30" alt="tracking-outline"> | [tracking-outline](./src/icons/TrackingOutline.tsx) |
 | <img src="./src/raw/tracking-solid.svg" width="30" alt="tracking-solid"> | [tracking-solid](./src/icons/TrackingSolid.tsx) |
 | <img src="./src/raw/trash-bin-outline.svg" width="30" alt="trash-bin-outline"> | [trash-bin-outline](./src/icons/TrashBinOutline.tsx) |
 | <img src="./src/raw/trash-bin-solid.svg" width="30" alt="trash-bin-solid"> | [trash-bin-solid](./src/icons/TrashBinSolid.tsx) |
+| <img src="./src/raw/truck-clock-outline.svg" width="30" alt="truck-clock-outline"> | [truck-clock-outline](./src/icons/TruckClockOutline.tsx) |
 | <img src="./src/raw/truck-clock-solid.svg" width="30" alt="truck-clock-solid"> | [truck-clock-solid](./src/icons/TruckClockSolid.tsx) |
 | <img src="./src/raw/truck-outline.svg" width="30" alt="truck-outline"> | [truck-outline](./src/icons/TruckOutline.tsx) |
 | <img src="./src/raw/truck-solid.svg" width="30" alt="truck-solid"> | [truck-solid](./src/icons/TruckSolid.tsx) |
