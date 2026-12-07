@@ -247,6 +247,7 @@ export default Avatar;
 | <img src="./src/raw/clapperboard-play-solid.svg" width="30" alt="clapperboard-play-solid"> | [clapperboard-play-solid](./src/icons/ClapperboardPlaySolid.tsx) |
 | <img src="./src/raw/clipboard-check-outline.svg" width="30" alt="clipboard-check-outline"> | [clipboard-check-outline](./src/icons/ClipboardCheckOutline.tsx) |
 | <img src="./src/raw/clipboard-check-solid.svg" width="30" alt="clipboard-check-solid"> | [clipboard-check-solid](./src/icons/ClipboardCheckSolid.tsx) |
+| <img src="./src/raw/clipboard-clean-solid.svg" width="30" alt="clipboard-clean-solid"> | [clipboard-clean-solid](./src/icons/ClipboardCleanSolid.tsx) |
 | <img src="./src/raw/clipboard-outline.svg" width="30" alt="clipboard-outline"> | [clipboard-outline](./src/icons/ClipboardOutline.tsx) |
 | <img src="./src/raw/clipboard-solid.svg" width="30" alt="clipboard-solid"> | [clipboard-solid](./src/icons/ClipboardSolid.tsx) |
 | <img src="./src/raw/clock-arrow-outline.svg" width="30" alt="clock-arrow-outline"> | [clock-arrow-outline](./src/icons/ClockArrowOutline.tsx) |
