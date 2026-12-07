@@ -159,6 +159,7 @@ export default Avatar;
 | <img src="./src/raw/book-open-solid.svg" width="30" alt="book-open-solid"> | [book-open-solid](./src/icons/BookOpenSolid.tsx) |
 | <img src="./src/raw/book-outline.svg" width="30" alt="book-outline"> | [book-outline](./src/icons/BookOutline.tsx) |
 | <img src="./src/raw/book-solid.svg" width="30" alt="book-solid"> | [book-solid](./src/icons/BookSolid.tsx) |
+| <img src="./src/raw/booth-curtain-outline.svg" width="30" alt="booth-curtain-outline"> | [booth-curtain-outline](./src/icons/BoothCurtainOutline.tsx) |
 | <img src="./src/raw/booth-curtain-solid.svg" width="30" alt="booth-curtain-solid"> | [booth-curtain-solid](./src/icons/BoothCurtainSolid.tsx) |
 | <img src="./src/raw/bowl-rice-solid.svg" width="30" alt="bowl-rice-solid"> | [bowl-rice-solid](./src/icons/BowlRiceSolid.tsx) |
 | <img src="./src/raw/brain-solid.svg" width="30" alt="brain-solid"> | [brain-solid](./src/icons/BrainSolid.tsx) |
