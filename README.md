@@ -171,7 +171,7 @@ export default Avatar;
 | <img src="./src/raw/building-solid.svg" width="30" alt="building-solid"> | [building-solid](./src/icons/BuildingSolid.tsx) |
 | <img src="./src/raw/bullhorn-outline.svg" width="30" alt="bullhorn-outline"> | [bullhorn-outline](./src/icons/BullhornOutline.tsx) |
 | <img src="./src/raw/bullhorn-solid.svg" width="30" alt="bullhorn-solid"> | [bullhorn-solid](./src/icons/BullhornSolid.tsx) |
-| <img src="./src/raw/burger-outline.svg" width="30" alt="burger-outline"> | [burger-outline](./src/icons/BurgerOutlineOutline.tsx) |
+| <img src="./src/raw/burger-outline.svg" width="30" alt="burger-outline"> | [burger-outline](./src/icons/BurgerOutline.tsx) |
 | <img src="./src/raw/cake-candles-solid.svg" width="30" alt="cake-candles-solid"> | [cake-candles-solid](./src/icons/CakeCandlesSolid.tsx) |
 | <img src="./src/raw/calendar-edit-outline.svg" width="30" alt="calendar-edit-outline"> | [calendar-edit-outline](./src/icons/CalendarEditOutline.tsx) |
 | <img src="./src/raw/calendar-edit-solid.svg" width="30" alt="calendar-edit-solid"> | [calendar-edit-solid](./src/icons/CalendarEditSolid.tsx) |
