@@ -425,6 +425,7 @@ import TrackingSolid from './TrackingSolid';
 import TrashBinOutline from './TrashBinOutline';
 import TrashBinSolid from './TrashBinSolid';
 import TruckClockOutline from './TruckClockOutline';
+import TruckClockSolid from './TruckClockSolid';
 import TruckOutline from './TruckOutline';
 import TruckSolid from './TruckSolid';
 import TShirtOutline from './TShirtOutline';
@@ -890,6 +891,7 @@ export {
   TrashBinOutline,
   TrashBinSolid,
   TruckClockOutline,
+  TruckClockSolid,
   TruckOutline,
   TruckSolid,
   TShirtOutline,
