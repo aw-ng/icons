@@ -501,6 +501,7 @@ export default Avatar;
 | <img src="./src/raw/tracking-solid.svg" width="30" alt="tracking-solid"> | [tracking-solid](./src/icons/TrackingSolid.tsx) |
 | <img src="./src/raw/trash-bin-outline.svg" width="30" alt="trash-bin-outline"> | [trash-bin-outline](./src/icons/TrashBinOutline.tsx) |
 | <img src="./src/raw/trash-bin-solid.svg" width="30" alt="trash-bin-solid"> | [trash-bin-solid](./src/icons/TrashBinSolid.tsx) |
+| <img src="./src/raw/truck-clock-outline.svg" width="30" alt="truck-clock-outline"> | [truck-clock-outline](./src/icons/TruckClockOutline.tsx) |
 | <img src="./src/raw/truck-outline.svg" width="30" alt="truck-outline"> | [truck-outline](./src/icons/TruckOutline.tsx) |
 | <img src="./src/raw/truck-solid.svg" width="30" alt="truck-solid"> | [truck-solid](./src/icons/TruckSolid.tsx) |
 | <img src="./src/raw/t-shirt-outline.svg" width="30" alt="t-shirt-outline"> | [t-shirt-outline](./src/icons/TShirtOutline.tsx) |
