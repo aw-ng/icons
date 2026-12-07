@@ -122,6 +122,7 @@ import CartPlusAltOutline from './CartPlusAltOutline';
 import CartPlusOutline from './CartPlusOutline';
 import CartSolid from './CartSolid';
 import CashRegisterOutline from './CashRegisterOutline';
+import CashSolid from './CashSolid';
 import ChalkboardOutline from './ChalkboardOutline';
 import ChalkboardSolid from './ChalkboardSolid';
 import ChalkboardUserOutline from './ChalkboardUserOutline';
@@ -588,6 +589,7 @@ export {
   CartPlusOutline,
   CartSolid,
   CashRegisterOutline,
+  CashSolid,
   ChalkboardOutline,
   ChalkboardSolid,
   ChalkboardUserOutline,
