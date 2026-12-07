@@ -235,6 +235,7 @@ export default Avatar;
 | <img src="./src/raw/circle-pause-solid.svg" width="30" alt="circle-pause-solid"> | [circle-pause-solid](./src/icons/CirclePauseSolid.tsx) |
 | <img src="./src/raw/circle-plus-outline.svg" width="30" alt="circle-plus-outline"> | [circle-plus-outline](./src/icons/CirclePlusOutline.tsx) |
 | <img src="./src/raw/circle-plus-solid.svg" width="30" alt="circle-plus-solid"> | [circle-plus-solid](./src/icons/CirclePlusSolid.tsx) |
+| <img src="./src/raw/clapperboard-play-solid.svg" width="30" alt="clapperboard-play-solid"> | [clapperboard-play-solid](./src/icons/ClapperboardPlaySolid.tsx) |
 | <img src="./src/raw/clipboard-check-outline.svg" width="30" alt="clipboard-check-outline"> | [clipboard-check-outline](./src/icons/ClipboardCheckOutline.tsx) |
 | <img src="./src/raw/clipboard-check-solid.svg" width="30" alt="clipboard-check-solid"> | [clipboard-check-solid](./src/icons/ClipboardCheckSolid.tsx) |
 | <img src="./src/raw/clipboard-outline.svg" width="30" alt="clipboard-outline"> | [clipboard-outline](./src/icons/ClipboardOutline.tsx) |
