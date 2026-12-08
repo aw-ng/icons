@@ -501,6 +501,7 @@ export default Avatar;
 | <img src="./src/raw/ticket-outline.svg" width="30" alt="ticket-outline"> | [ticket-outline](./src/icons/TicketOutline.tsx) |
 | <img src="./src/raw/ticket-solid.svg" width="30" alt="ticket-solid"> | [ticket-solid](./src/icons/TicketSolid.tsx) |
 | <img src="./src/raw/toggle-header-cell-outline.svg" width="30" alt="toggle-header-cell-outline"> | [toggle-header-cell-outline](./src/icons/ToggleHeaderCellOutline.tsx) |
+| <img src="./src/raw/toggle-header-column-outline.svg" width="30" alt="toggle-header-column-outline"> | [toggle-header-column-outline](./src/icons/ToggleHeaderColumnOutline.tsx) |
 | <img src="./src/raw/tools-outline.svg" width="30" alt="tools-outline"> | [tools-outline](./src/icons/ToolsOutline.tsx) |
 | <img src="./src/raw/tracking-outline.svg" width="30" alt="tracking-outline"> | [tracking-outline](./src/icons/TrackingOutline.tsx) |
 | <img src="./src/raw/tracking-solid.svg" width="30" alt="tracking-solid"> | [tracking-solid](./src/icons/TrackingSolid.tsx) |
