@@ -99,6 +99,7 @@ import BullhornOutline from './BullhornOutline';
 import BullhornSolid from './BullhornSolid';
 import BurgerOutline from './BurgerOutline';
 import BurgerSolid from './BurgerSolid';
+import CakeCandlesOutline from './CakeCandlesOutline';
 import CakeCandlesSolid from './CakeCandlesSolid';
 import CalendarEditOutline from './CalendarEditOutline';
 import CalendarEditSolid from './CalendarEditSolid';
@@ -579,6 +580,7 @@ export {
   BullhornSolid,
   BurgerOutline,
   BurgerSolid,
+  CakeCandlesOutline,
   CakeCandlesSolid,
   CalendarEditOutline,
   CalendarEditSolid,
