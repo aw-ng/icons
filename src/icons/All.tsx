@@ -428,6 +428,7 @@ import ToggleHeaderColumnOutline from './ToggleHeaderColumnOutline';
 import ToolsOutline from './ToolsOutline';
 import TrackingOutline from './TrackingOutline';
 import TrackingSolid from './TrackingSolid';
+import ToggleHeaderRowOutline from './ToggleHeaderRowOutline';
 import TrashBinOutline from './TrashBinOutline';
 import TrashBinSolid from './TrashBinSolid';
 import TruckClockOutline from './TruckClockOutline';
@@ -897,6 +898,7 @@ export {
   TicketSolid,
   ToggleHeaderCellOutline,
   ToggleHeaderColumnOutline,
+  ToggleHeaderRowOutline,
   ToolsOutline,
   TrackingOutline,
   TrackingSolid,
