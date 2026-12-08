@@ -159,6 +159,7 @@ export default Avatar;
 | <img src="./src/raw/book-open-solid.svg" width="30" alt="book-open-solid"> | [book-open-solid](./src/icons/BookOpenSolid.tsx) |
 | <img src="./src/raw/book-outline.svg" width="30" alt="book-outline"> | [book-outline](./src/icons/BookOutline.tsx) |
 | <img src="./src/raw/book-solid.svg" width="30" alt="book-solid"> | [book-solid](./src/icons/BookSolid.tsx) |
+| <img src="./src/raw/booth-curtain-outline.svg" width="30" alt="booth-curtain-outline"> | [booth-curtain-outline](./src/icons/BoothCurtainOutline.tsx) |
 | <img src="./src/raw/booth-curtain-solid.svg" width="30" alt="booth-curtain-solid"> | [booth-curtain-solid](./src/icons/BoothCurtainSolid.tsx) |
 | <img src="./src/raw/bowl-rice-solid.svg" width="30" alt="bowl-rice-solid"> | [bowl-rice-solid](./src/icons/BowlRiceSolid.tsx) |
 | <img src="./src/raw/brain-solid.svg" width="30" alt="brain-solid"> | [brain-solid](./src/icons/BrainSolid.tsx) |
@@ -172,6 +173,7 @@ export default Avatar;
 | <img src="./src/raw/building-solid.svg" width="30" alt="building-solid"> | [building-solid](./src/icons/BuildingSolid.tsx) |
 | <img src="./src/raw/bullhorn-outline.svg" width="30" alt="bullhorn-outline"> | [bullhorn-outline](./src/icons/BullhornOutline.tsx) |
 | <img src="./src/raw/bullhorn-solid.svg" width="30" alt="bullhorn-solid"> | [bullhorn-solid](./src/icons/BullhornSolid.tsx) |
+| <img src="./src/raw/burger-outline.svg" width="30" alt="burger-outline"> | [burger-outline](./src/icons/BurgerOutline.tsx) |
 | <img src="./src/raw/cake-candles-solid.svg" width="30" alt="cake-candles-solid"> | [cake-candles-solid](./src/icons/CakeCandlesSolid.tsx) |
 | <img src="./src/raw/calendar-edit-outline.svg" width="30" alt="calendar-edit-outline"> | [calendar-edit-outline](./src/icons/CalendarEditOutline.tsx) |
 | <img src="./src/raw/calendar-edit-solid.svg" width="30" alt="calendar-edit-solid"> | [calendar-edit-solid](./src/icons/CalendarEditSolid.tsx) |
@@ -204,6 +206,7 @@ export default Avatar;
 | <img src="./src/raw/chalkboard-solid.svg" width="30" alt="chalkboard-solid"> | [chalkboard-solid](./src/icons/ChalkboardSolid.tsx) |
 | <img src="./src/raw/chalkboard-user-outline.svg" width="30" alt="chalkboard-user-outline"> | [chalkboard-user-outline](./src/icons/ChalkboardUserOutline.tsx) |
 | <img src="./src/raw/chalkboard-user-solid.svg" width="30" alt="chalkboard-user-solid"> | [chalkboard-user-solid](./src/icons/ChalkboardUserSolid.tsx) |
+| <img src="./src/raw/champagne-glasses-outline.svg" width="30" alt="champagne-glasses-outline"> | [champagne-glasses-outline](./src/icons/ChampagneGlassesOutline.tsx) |
 | <img src="./src/raw/chart-line-up-outline.svg" width="30" alt="chart-line-up-outline"> | [chart-line-up-outline](./src/icons/ChartLineUpOutline.tsx) |
 | <img src="./src/raw/chart-mixed-dollar-solid.svg" width="30" alt="chart-mixed-dollar-solid"> | [chart-mixed-dollar-solid](./src/icons/ChartMixedDollarSolid.tsx) |
 | <img src="./src/raw/chart-outline.svg" width="30" alt="chart-outline"> | [chart-outline](./src/icons/ChartOutline.tsx) |
@@ -497,6 +500,8 @@ export default Avatar;
 | <img src="./src/raw/thumbs-up-solid.svg" width="30" alt="thumbs-up-solid"> | [thumbs-up-solid](./src/icons/ThumbsUpSolid.tsx) |
 | <img src="./src/raw/ticket-outline.svg" width="30" alt="ticket-outline"> | [ticket-outline](./src/icons/TicketOutline.tsx) |
 | <img src="./src/raw/ticket-solid.svg" width="30" alt="ticket-solid"> | [ticket-solid](./src/icons/TicketSolid.tsx) |
+| <img src="./src/raw/toggle-header-cell-outline.svg" width="30" alt="toggle-header-cell-outline"> | [toggle-header-cell-outline](./src/icons/ToggleHeaderCellOutline.tsx) |
+| <img src="./src/raw/toggle-header-column-outline.svg" width="30" alt="toggle-header-column-outline"> | [toggle-header-column-outline](./src/icons/ToggleHeaderColumnOutline.tsx) |
 | <img src="./src/raw/toggle-header-row-outline.svg" width="30" alt="toggle-header-row-outline"> | [toggle-header-row-outline](./src/icons/ToggleHeaderRowOutline.tsx) |
 | <img src="./src/raw/tools-outline.svg" width="30" alt="tools-outline"> | [tools-outline](./src/icons/ToolsOutline.tsx) |
 | <img src="./src/raw/tracking-outline.svg" width="30" alt="tracking-outline"> | [tracking-outline](./src/icons/TrackingOutline.tsx) |

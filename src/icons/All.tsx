@@ -80,6 +80,7 @@ import BookOpenReaderSolid from './BookOpenReaderSolid';
 import BookOpenSolid from './BookOpenSolid';
 import BookOutline from './BookOutline';
 import BookSolid from './BookSolid';
+import BoothCurtainOutline from './BoothCurtainOutline';
 import BoothCurtainSolid from './BoothCurtainSolid';
 import BowlFoodOutline from './BowlFoodOutline';
 import BowlFoodSolid from './BowlFoodSolid';
@@ -95,6 +96,7 @@ import BuildingOutline from './BuildingOutline';
 import BuildingSolid from './BuildingSolid';
 import BullhornOutline from './BullhornOutline';
 import BullhornSolid from './BullhornSolid';
+import BurgerOutline from './BurgerOutline';
 import CakeCandlesSolid from './CakeCandlesSolid';
 import CalendarEditOutline from './CalendarEditOutline';
 import CalendarEditSolid from './CalendarEditSolid';
@@ -127,6 +129,7 @@ import ChalkboardOutline from './ChalkboardOutline';
 import ChalkboardSolid from './ChalkboardSolid';
 import ChalkboardUserOutline from './ChalkboardUserOutline';
 import ChalkboardUserSolid from './ChalkboardUserSolid';
+import ChampagneGlassesOutline from './ChampagneGlassesOutline';
 import ChartLineUpOutline from './ChartLineUpOutline';
 import ChartMixedDollarSolid from './ChartMixedDollarSolid';
 import ChartOutline from './ChartOutline';
@@ -420,6 +423,8 @@ import ThumbsUpOutline from './ThumbsUpOutline';
 import ThumbsUpSolid from './ThumbsUpSolid';
 import TicketOutline from './TicketOutline';
 import TicketSolid from './TicketSolid';
+import ToggleHeaderCellOutline from './ToggleHeaderCellOutline';
+import ToggleHeaderColumnOutline from './ToggleHeaderColumnOutline';
 import ToolsOutline from './ToolsOutline';
 import TrackingOutline from './TrackingOutline';
 import TrackingSolid from './TrackingSolid';
@@ -548,6 +553,7 @@ export {
   BookOpenSolid,
   BookOutline,
   BookSolid,
+  BoothCurtainOutline,
   BoothCurtainSolid,
   BowlFoodOutline,
   BowlFoodSolid,
@@ -563,6 +569,7 @@ export {
   BuildingSolid,
   BullhornOutline,
   BullhornSolid,
+  BurgerOutline,
   CakeCandlesSolid,
   CalendarEditOutline,
   CalendarEditSolid,
@@ -595,6 +602,7 @@ export {
   ChalkboardSolid,
   ChalkboardUserOutline,
   ChalkboardUserSolid,
+  ChampagneGlassesOutline,
   ChartLineUpOutline,
   ChartMixedDollarSolid,
   ChartOutline,
@@ -888,6 +896,8 @@ export {
   TableRowSolid,
   TicketOutline,
   TicketSolid,
+  ToggleHeaderCellOutline,
+  ToggleHeaderColumnOutline,
   ToggleHeaderRowOutline,
   ToolsOutline,
   TrackingOutline,
