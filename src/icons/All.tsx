@@ -180,6 +180,7 @@ import ClockSolid from './ClockSolid';
 import CloseCircleOutline from './CloseCircleOutline';
 import CloseCircleSolid from './CloseCircleSolid';
 import CloseSidebarAltOutline from './CloseSidebarAltOutline';
+import CloseSidebarOutline from './CloseSidebarOutline';
 import CloseSidebarSolid from './CloseSidebarSolid';
 import CloudArrowUpOutline from './CloudArrowUpOutline';
 import CloudArrowUpSolid from './CloudArrowUpSolid';
@@ -673,6 +674,7 @@ export {
   CloseCircleOutline,
   CloseCircleSolid,
   CloseSidebarAltOutline,
+  CloseSidebarOutline,
   CloseSidebarSolid,
   CloudArrowUpOutline,
   CloudArrowUpSolid,
