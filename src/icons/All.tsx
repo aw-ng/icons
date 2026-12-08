@@ -80,6 +80,7 @@ import BookOpenReaderSolid from './BookOpenReaderSolid';
 import BookOpenSolid from './BookOpenSolid';
 import BookOutline from './BookOutline';
 import BookSolid from './BookSolid';
+import BoothCurtainOutline from './BoothCurtainOutline';
 import BoothCurtainSolid from './BoothCurtainSolid';
 import BowlFoodOutline from './BowlFoodOutline';
 import BowlFoodSolid from './BowlFoodSolid';
@@ -548,6 +549,7 @@ export {
   BookOpenSolid,
   BookOutline,
   BookSolid,
+  BoothCurtainOutline,
   BoothCurtainSolid,
   BowlFoodOutline,
   BowlFoodSolid,
