@@ -176,6 +176,7 @@ export default Avatar;
 | <img src="./src/raw/bullhorn-solid.svg" width="30" alt="bullhorn-solid"> | [bullhorn-solid](./src/icons/BullhornSolid.tsx) |
 | <img src="./src/raw/burger-outline.svg" width="30" alt="burger-outline"> | [burger-outline](./src/icons/BurgerOutline.tsx) |
 | <img src="./src/raw/burger-solid.svg" width="30" alt="burger-solid"> | [burger-solid](./src/icons/BurgerSolid.tsx) |
+| <img src="./src/raw/cake-candles-outline.svg" width="30" alt="cake-candles-outline"> | [cake-candles-outline](./src/icons/CakeCandlesOutline.tsx) |
 | <img src="./src/raw/cake-candles-solid.svg" width="30" alt="cake-candles-solid"> | [cake-candles-solid](./src/icons/CakeCandlesSolid.tsx) |
 | <img src="./src/raw/calendar-edit-outline.svg" width="30" alt="calendar-edit-outline"> | [calendar-edit-outline](./src/icons/CalendarEditOutline.tsx) |
 | <img src="./src/raw/calendar-edit-solid.svg" width="30" alt="calendar-edit-solid"> | [calendar-edit-solid](./src/icons/CalendarEditSolid.tsx) |
