@@ -122,6 +122,7 @@ import CaretSortSolid from './CaretSortSolid';
 import CaretUpOutline from './CaretUpOutline';
 import CaretUpSolid from './CaretUpSolid';
 import CarrotOutline from './CarrotOutline';
+import CarrotSolid from './CarrotSolid'
 import CartPlusAltOutline from './CartPlusAltOutline';
 import CartPlusOutline from './CartPlusOutline';
 import CartSolid from './CartSolid';
@@ -600,6 +601,7 @@ export {
   CaretUpOutline,
   CaretUpSolid,
   CarrotOutline,
+  CarrotSolid,
   CartPlusAltOutline,
   CartPlusOutline,
   CartSolid,
