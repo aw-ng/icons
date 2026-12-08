@@ -420,6 +420,7 @@ import ThumbsUpOutline from './ThumbsUpOutline';
 import ThumbsUpSolid from './ThumbsUpSolid';
 import TicketOutline from './TicketOutline';
 import TicketSolid from './TicketSolid';
+import ToggleHeaderColumnOutline from './ToggleHeaderColumnOutline';
 import ToolsOutline from './ToolsOutline';
 import TrackingOutline from './TrackingOutline';
 import TrackingSolid from './TrackingSolid';
@@ -887,6 +888,7 @@ export {
   TableRowSolid,
   TicketOutline,
   TicketSolid,
+  ToggleHeaderColumnOutline,
   ToolsOutline,
   TrackingOutline,
   TrackingSolid,
