@@ -202,6 +202,7 @@ import CodePullRequestSolid from './CodePullRequestSolid';
 import CogOutline from './CogOutline';
 import CogSolid from './CogSolid';
 import ColumnSolid from './ColumnSolid';
+import CompressOutline from './CompressOutline';
 import ComputerSpeakerOutline from './ComputerSpeakerOutline';
 import ComputerSpeakerSolid from './ComputerSpeakerSolid';
 import CreditCardOutline from './CreditCardOutline';
@@ -703,6 +704,7 @@ export {
   CogOutline,
   CogSolid,
   ColumnSolid,
+  CompressOutline,
   ComputerSpeakerOutline,
   ComputerSpeakerSolid,
   CreditCardOutline,
