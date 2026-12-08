@@ -130,6 +130,7 @@ import ChalkboardSolid from './ChalkboardSolid';
 import ChalkboardUserOutline from './ChalkboardUserOutline';
 import ChalkboardUserSolid from './ChalkboardUserSolid';
 import ChampagneGlassesOutline from './ChampagneGlassesOutline';
+import ChartLineDownOutline from './ChartLineDownOutline';
 import ChartLineUpOutline from './ChartLineUpOutline';
 import ChartMixedDollarSolid from './ChartMixedDollarSolid';
 import ChartOutline from './ChartOutline';
@@ -603,6 +604,7 @@ export {
   ChalkboardUserOutline,
   ChalkboardUserSolid,
   ChampagneGlassesOutline,
+  ChartLineDownOutline,
   ChartLineUpOutline,
   ChartMixedDollarSolid,
   ChartOutline,
