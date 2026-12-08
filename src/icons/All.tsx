@@ -85,6 +85,7 @@ import BoothCurtainSolid from './BoothCurtainSolid';
 import BowlFoodOutline from './BowlFoodOutline';
 import BowlFoodSolid from './BowlFoodSolid';
 import BowlRiceSolid from './BowlRiceSolid';
+import BrainOutline from './BrainOutline';
 import BrainSolid from './BrainSolid';
 import BreadSliceOutline from './BreadSliceOutline';
 import BreadSliceSolid from './BreadSliceSolid';
@@ -563,6 +564,7 @@ export {
   BowlFoodOutline,
   BowlFoodSolid,
   BowlRiceSolid,
+  BrainOutline,
   BrainSolid,
   BreadSliceOutline,
   BreadSliceSolid,
