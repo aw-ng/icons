@@ -115,6 +115,7 @@ import CameraPhotoOutline from './CameraPhotoOutline';
 import CameraPhotoSolid from './CameraPhotoSolid';
 import CandyCaneOutline from './CandyCaneOutline';
 import CandyCaneSolid from './CandyCaneSolid';
+import CaptionOutline from './CaptionOutline';
 import CaptionSolid from './CaptionSolid';
 import CaretDownSolid from './CaretDownSolid';
 import CaretLeftOutline from './CaretLeftOutline';
@@ -597,6 +598,7 @@ export {
   CameraPhotoSolid,
   CandyCaneOutline,
   CandyCaneSolid,
+  CaptionOutline,
   CaptionSolid,
   CaretDownSolid,
   CaretLeftOutline,
