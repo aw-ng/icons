@@ -123,6 +123,7 @@ import {
   CaretUpOutline,
   CaretUpSolid,
   CarrotOutline,
+  CarrotSolid,
   CartPlusAltOutline,
   CartPlusOutline,
   CartSolid,
@@ -475,7 +476,6 @@ import {
   ZoomInOutline,
   ZoomOutOutline,
   ZoomOutSolid,
-  CarrotSolid,
 } from '../icons/All';
 
 export const iconsMap: Record<string, string> = {
