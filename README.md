@@ -190,6 +190,7 @@ export default Avatar;
 | <img src="./src/raw/camera-phone-solid.svg" width="30" alt="camera-phone-solid"> | [camera-phone-solid](./src/icons/CameraPhoneSolid.tsx) |
 | <img src="./src/raw/camera-photo-outline.svg" width="30" alt="camera-photo-outline"> | [camera-photo-outline](./src/icons/CameraPhotoOutline.tsx) |
 | <img src="./src/raw/camera-photo-solid.svg" width="30" alt="camera-photo-solid"> | [camera-photo-solid](./src/icons/CameraPhotoSolid.tsx) |
+| <img src="./src/raw/candy-cane-outline.svg" width="30" alt="candy-cane-outline"> | [candy-cane-outline](./src/icons/CandyCaneOutline.tsx) |
 | <img src="./src/raw/candy-cane-solid.svg" width="30" alt="candy-cane-solid"> | [candy-cane-solid](./src/icons/CandyCaneSolid.tsx) |
 | <img src="./src/raw/caption-solid.svg" width="30" alt="caption-solid"> | [caption-solid](./src/icons/CaptionSolid.tsx) |
 | <img src="./src/raw/caret-down-solid.svg" width="30" alt="caret-down-solid"> | [caret-down-solid](./src/icons/CaretDownSolid.tsx) |
