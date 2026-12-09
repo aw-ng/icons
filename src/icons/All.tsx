@@ -122,6 +122,7 @@ import CaretDownOutline from './CaretDownOutline';
 import CaretDownSolid from './CaretDownSolid';
 import CaretLeftOutline from './CaretLeftOutline';
 import CaretLeftSolid from './CaretLeftSolid';
+import CaretRightOutline from './CaretRightOutline';
 import CaretRightSolid from './CaretRightSolid';
 import CaretSortOutline from './CaretSortOutline';
 import CaretSortSolid from './CaretSortSolid';
@@ -610,6 +611,7 @@ export {
   CaretDownSolid,
   CaretLeftOutline,
   CaretLeftSolid,
+  CaretRightOutline,
   CaretRightSolid,
   CaretSortOutline,
   CaretSortSolid,
