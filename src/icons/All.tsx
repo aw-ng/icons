@@ -117,6 +117,7 @@ import CandyCaneOutline from './CandyCaneOutline';
 import CandyCaneSolid from './CandyCaneSolid';
 import CaptionOutline from './CaptionOutline';
 import CaptionSolid from './CaptionSolid';
+import CaretDownOutline from './CaretDownOutline';
 import CaretDownSolid from './CaretDownSolid';
 import CaretLeftOutline from './CaretLeftOutline';
 import CaretLeftSolid from './CaretLeftSolid';
@@ -601,6 +602,7 @@ export {
   CandyCaneSolid,
   CaptionOutline,
   CaptionSolid,
+  CaretDownOutline,
   CaretDownSolid,
   CaretLeftOutline,
   CaretLeftSolid,

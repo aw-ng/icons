@@ -194,6 +194,7 @@ export default Avatar;
 | <img src="./src/raw/candy-cane-solid.svg" width="30" alt="candy-cane-solid"> | [candy-cane-solid](./src/icons/CandyCaneSolid.tsx) |
 | <img src="./src/raw/caption-outline.svg" width="30" alt="caption-outline"> | [caption-outline](./src/icons/CaptionOutline.tsx) |
 | <img src="./src/raw/caption-solid.svg" width="30" alt="caption-solid"> | [caption-solid](./src/icons/CaptionSolid.tsx) |
+| <img src="./src/raw/caret-down-Outline.svg" width="30" alt="caret-down-Outline"> | [caret-down-Outline](./src/icons/CaretDownOutline.tsx) |
 | <img src="./src/raw/caret-down-solid.svg" width="30" alt="caret-down-solid"> | [caret-down-solid](./src/icons/CaretDownSolid.tsx) |
 | <img src="./src/raw/caret-left-outline.svg" width="30" alt="caret-left-outline"> | [caret-left-outline](./src/icons/CaretLeftOutline.tsx) |
 | <img src="./src/raw/caret-left-solid.svg" width="30" alt="caret-left-solid"> | [caret-left-solid](./src/icons/CaretLeftSolid.tsx) |
