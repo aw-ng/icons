@@ -151,6 +151,7 @@ import CheckCircleSolid from './CheckCircleSolid';
 import CheckOutline from './CheckOutline';
 import CheckPlusCircleSolid from './CheckPlusCircleSolid';
 import CheeseOutline from './CheeseOutline';
+import CheeseSolid from './CheeseSolid';
 import ChevronDoubleDownOutline from './ChevronDoubleDownOutline';
 import ChevronDoubleLeftOutline from './ChevronDoubleLeftOutline';
 import ChevronDoubleRightOutline from './ChevronDoubleRightOutline';
@@ -639,6 +640,7 @@ export {
   CheckOutline,
   CheckPlusCircleSolid,
   CheeseOutline,
+  CheeseSolid,
   ChevronDoubleDownOutline,
   ChevronDoubleLeftOutline,
   ChevronDoubleRightOutline,
