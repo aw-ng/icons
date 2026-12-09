@@ -204,6 +204,7 @@ export default Avatar;
 | <img src="./src/raw/caret-up-outline.svg" width="30" alt="caret-up-outline"> | [caret-up-outline](./src/icons/CaretUpOutline.tsx) |
 | <img src="./src/raw/caret-up-solid.svg" width="30" alt="caret-up-solid"> | [caret-up-solid](./src/icons/CaretUpSolid.tsx) |
 | <img src="./src/raw/carrot-outline.svg" width="30" alt="carrot-outline"> | [carrot-outline](./src/icons/CarrotOutline.tsx) |
+| <img src="./src/raw/carrot-solid.svg" width="30" alt="carrot-solid"> | [carrot-solid](./src/icons/CarrotSolid.tsx) |
 | <img src="./src/raw/cart-plus-alt-outline.svg" width="30" alt="cart-plus-alt-outline"> | [cart-plus-alt-outline](./src/icons/CartPlusAltOutline.tsx) |
 | <img src="./src/raw/cart-plus-outline.svg" width="30" alt="cart-plus-outline"> | [cart-plus-outline](./src/icons/CartPlusOutline.tsx) |
 | <img src="./src/raw/cart-solid.svg" width="30" alt="cart-solid"> | [cart-solid](./src/icons/CartSolid.tsx) |
