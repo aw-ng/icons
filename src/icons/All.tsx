@@ -170,6 +170,7 @@ import CirclePlusSolid from './CirclePlusSolid';
 import ClapperboardPlaySolid from './ClapperboardPlaySolid';
 import ClipboardCheckOutline from './ClipboardCheckOutline';
 import ClipboardCheckSolid from './ClipboardCheckSolid';
+import ClipboardCleanSolid from './ClipboardCleanSolid';
 import ClipboardOutline from './ClipboardOutline';
 import ClipboardSolid from './ClipboardSolid';
 import ClockArrowOutline from './ClockArrowOutline';
@@ -660,6 +661,7 @@ export {
   ClapperboardPlaySolid,
   ClipboardCheckOutline,
   ClipboardCheckSolid,
+  ClipboardCleanSolid,
   ClipboardOutline,
   ClipboardSolid,
   ClockArrowOutline,
