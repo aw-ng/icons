@@ -339,6 +339,7 @@ import LaptopFileSolid from './LaptopFileSolid';
 import LaravelSolid from './LaravelSolid';
 import LayersOutline from './LayersOutline';
 import LayersSolid from './LayersSolid';
+import LemonSolid from './LemonSolid';
 import LetterBoldOutline from './LetterBoldOutline';
 import LightbulbSolid from './LightbulbSolid';
 import LightbulbOutline from './LightbulbOutline';
@@ -833,6 +834,7 @@ export {
   LaravelSolid,
   LayersOutline,
   LayersSolid,
+  LemonSolid,
   LetterBoldOutline,
   LightbulbSolid,
   LightbulbOutline,
