@@ -416,6 +416,7 @@ export default Avatar;
 | <img src="./src/raw/laravel-solid.svg" width="30" alt="laravel-solid"> | [laravel-solid](./src/icons/LaravelSolid.tsx) |
 | <img src="./src/raw/layers-outline.svg" width="30" alt="layers-outline"> | [layers-outline](./src/icons/LayersOutline.tsx) |
 | <img src="./src/raw/layers-solid.svg" width="30" alt="layers-solid"> | [layers-solid](./src/icons/LayersSolid.tsx) |
+| <img src="./src/raw/lemon-outline.svg" width="30" alt="lemon-outline"> | [lemon-outline](./src/icons/LemonOutline.tsx) |
 | <img src="./src/raw/lemon-solid.svg" width="30" alt="lemon-solid"> | [lemon-solid](./src/icons/LemonSolid.tsx) |
 | <img src="./src/raw/letter-bold-outline.svg" width="30" alt="letter-bold-outline"> | [letter-bold-outline](./src/icons/LetterBoldOutline.tsx) |
 | <img src="./src/raw/lightbulb-solid.svg" width="30" alt="lightbulb-solid"> | [lightbulb-solid](./src/icons/LightbulbSolid.tsx) |
