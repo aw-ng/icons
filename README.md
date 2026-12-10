@@ -161,6 +161,7 @@ export default Avatar;
 | <img src="./src/raw/book-solid.svg" width="30" alt="book-solid"> | [book-solid](./src/icons/BookSolid.tsx) |
 | <img src="./src/raw/booth-curtain-outline.svg" width="30" alt="booth-curtain-outline"> | [booth-curtain-outline](./src/icons/BoothCurtainOutline.tsx) |
 | <img src="./src/raw/booth-curtain-solid.svg" width="30" alt="booth-curtain-solid"> | [booth-curtain-solid](./src/icons/BoothCurtainSolid.tsx) |
+| <img src="./src/raw/bowl-rice-outline.svg" width="30" alt="bowl-rice-outline"> | [bowl-rice-outline](./src/icons/BowlRiceOutline.tsx) |
 | <img src="./src/raw/bowl-rice-solid.svg" width="30" alt="bowl-rice-solid"> | [bowl-rice-solid](./src/icons/BowlRiceSolid.tsx) |
 | <img src="./src/raw/brain-outline.svg" width="30" alt="brain-outline"> | [brain-outline](./src/icons/BrainOutline.tsx) |
 | <img src="./src/raw/brain-solid.svg" width="30" alt="brain-solid"> | [brain-solid](./src/icons/BrainSolid.tsx) |
@@ -192,16 +193,20 @@ export default Avatar;
 | <img src="./src/raw/camera-photo-solid.svg" width="30" alt="camera-photo-solid"> | [camera-photo-solid](./src/icons/CameraPhotoSolid.tsx) |
 | <img src="./src/raw/candy-cane-outline.svg" width="30" alt="candy-cane-outline"> | [candy-cane-outline](./src/icons/CandyCaneOutline.tsx) |
 | <img src="./src/raw/candy-cane-solid.svg" width="30" alt="candy-cane-solid"> | [candy-cane-solid](./src/icons/CandyCaneSolid.tsx) |
+| <img src="./src/raw/caption-outline.svg" width="30" alt="caption-outline"> | [caption-outline](./src/icons/CaptionOutline.tsx) |
 | <img src="./src/raw/caption-solid.svg" width="30" alt="caption-solid"> | [caption-solid](./src/icons/CaptionSolid.tsx) |
+| <img src="./src/raw/caret-down-Outline.svg" width="30" alt="caret-down-Outline"> | [caret-down-Outline](./src/icons/CaretDownOutline.tsx) |
 | <img src="./src/raw/caret-down-solid.svg" width="30" alt="caret-down-solid"> | [caret-down-solid](./src/icons/CaretDownSolid.tsx) |
 | <img src="./src/raw/caret-left-outline.svg" width="30" alt="caret-left-outline"> | [caret-left-outline](./src/icons/CaretLeftOutline.tsx) |
 | <img src="./src/raw/caret-left-solid.svg" width="30" alt="caret-left-solid"> | [caret-left-solid](./src/icons/CaretLeftSolid.tsx) |
+| <img src="./src/raw/caret-right-outline.svg" width="30" alt="caret-right-outline"> | [caret-right-outline](./src/icons/CaretRightOutline.tsx) |
 | <img src="./src/raw/caret-right-solid.svg" width="30" alt="caret-right-solid"> | [caret-right-solid](./src/icons/CaretRightSolid.tsx) |
 | <img src="./src/raw/caret-sort-outline.svg" width="30" alt="caret-sort-outline"> | [caret-sort-outline](./src/icons/CaretSortOutline.tsx) |
 | <img src="./src/raw/caret-sort-solid.svg" width="30" alt="caret-sort-solid"> | [caret-sort-solid](./src/icons/CaretSortSolid.tsx) |
 | <img src="./src/raw/caret-up-outline.svg" width="30" alt="caret-up-outline"> | [caret-up-outline](./src/icons/CaretUpOutline.tsx) |
 | <img src="./src/raw/caret-up-solid.svg" width="30" alt="caret-up-solid"> | [caret-up-solid](./src/icons/CaretUpSolid.tsx) |
 | <img src="./src/raw/carrot-outline.svg" width="30" alt="carrot-outline"> | [carrot-outline](./src/icons/CarrotOutline.tsx) |
+| <img src="./src/raw/carrot-solid.svg" width="30" alt="carrot-solid"> | [carrot-solid](./src/icons/CarrotSolid.tsx) |
 | <img src="./src/raw/cart-outline.svg" width="30" alt="cart-outline"> | [cart-outline](./src/icons/CartOutline.tsx) |
 | <img src="./src/raw/cart-plus-alt-outline.svg" width="30" alt="cart-plus-alt-outline"> | [cart-plus-alt-outline](./src/icons/CartPlusAltOutline.tsx) |
 | <img src="./src/raw/cart-plus-outline.svg" width="30" alt="cart-plus-outline"> | [cart-plus-outline](./src/icons/CartPlusOutline.tsx) |
@@ -224,6 +229,8 @@ export default Avatar;
 | <img src="./src/raw/check-circle-solid.svg" width="30" alt="check-circle-solid"> | [check-circle-solid](./src/icons/CheckCircleSolid.tsx) |
 | <img src="./src/raw/check-outline.svg" width="30" alt="check-outline"> | [check-outline](./src/icons/CheckOutline.tsx) |
 | <img src="./src/raw/check-plus-circle-solid.svg" width="30" alt="check-plus-circle-solid"> | [check-plus-circle-solid](./src/icons/CheckPlusCircleSolid.tsx) |
+| <img src="./src/raw/cheese-outline.svg" width="30" alt="cheese-outline"> | [cheese-outline](./src/icons/CheeseOutline.tsx) |
+| <img src="./src/raw/cheese-solid.svg" width="30" alt="cheese-solid"> | [cheese-solid](./src/icons/CheeseSolid.tsx) |
 | <img src="./src/raw/chevron-double-down-outline.svg" width="30" alt="chevron-double-down-outline"> | [chevron-double-down-outline](./src/icons/ChevronDoubleDownOutline.tsx) |
 | <img src="./src/raw/chevron-double-left-outline.svg" width="30" alt="chevron-double-left-outline"> | [chevron-double-left-outline](./src/icons/ChevronDoubleLeftOutline.tsx) |
 | <img src="./src/raw/chevron-double-right-outline.svg" width="30" alt="chevron-double-right-outline"> | [chevron-double-right-outline](./src/icons/ChevronDoubleRightOutline.tsx) |
@@ -238,8 +245,11 @@ export default Avatar;
 | <img src="./src/raw/circle-pause-solid.svg" width="30" alt="circle-pause-solid"> | [circle-pause-solid](./src/icons/CirclePauseSolid.tsx) |
 | <img src="./src/raw/circle-plus-outline.svg" width="30" alt="circle-plus-outline"> | [circle-plus-outline](./src/icons/CirclePlusOutline.tsx) |
 | <img src="./src/raw/circle-plus-solid.svg" width="30" alt="circle-plus-solid"> | [circle-plus-solid](./src/icons/CirclePlusSolid.tsx) |
+| <img src="./src/raw/clapperboard-play-solid.svg" width="30" alt="clapperboard-play-solid"> | [clapperboard-play-solid](./src/icons/ClapperboardPlaySolid.tsx) |
 | <img src="./src/raw/clipboard-check-outline.svg" width="30" alt="clipboard-check-outline"> | [clipboard-check-outline](./src/icons/ClipboardCheckOutline.tsx) |
 | <img src="./src/raw/clipboard-check-solid.svg" width="30" alt="clipboard-check-solid"> | [clipboard-check-solid](./src/icons/ClipboardCheckSolid.tsx) |
+| <img src="./src/raw/clipboard-clean-solid.svg" width="30" alt="clipboard-clean-solid"> | [clipboard-clean-solid](./src/icons/ClipboardCleanSolid.tsx) |
+| <img src="./src/raw/clipboard-list-solid.svg" width="30" alt="clipboard-list-solid"> | [clipboard-list-solid](./src/icons/ClipboardListSolid.tsx) |
 | <img src="./src/raw/clipboard-outline.svg" width="30" alt="clipboard-outline"> | [clipboard-outline](./src/icons/ClipboardOutline.tsx) |
 | <img src="./src/raw/clipboard-solid.svg" width="30" alt="clipboard-solid"> | [clipboard-solid](./src/icons/ClipboardSolid.tsx) |
 | <img src="./src/raw/clock-arrow-outline.svg" width="30" alt="clock-arrow-outline"> | [clock-arrow-outline](./src/icons/ClockArrowOutline.tsx) |
@@ -247,6 +257,7 @@ export default Avatar;
 | <img src="./src/raw/clock-solid.svg" width="30" alt="clock-solid"> | [clock-solid](./src/icons/ClockSolid.tsx) |
 | <img src="./src/raw/close-circle-outline.svg" width="30" alt="close-circle-outline"> | [close-circle-outline](./src/icons/CloseCircleOutline.tsx) |
 | <img src="./src/raw/close-circle-solid.svg" width="30" alt="close-circle-solid"> | [close-circle-solid](./src/icons/CloseCircleSolid.tsx) |
+| <img src="./src/raw/close-sidebar-alt-outline.svg" width="30" alt="close-sidebar-alt-outline"> | [close-sidebar-alt-outline](./src/icons/CloseSidebarAltOutline.tsx) |
 | <img src="./src/raw/close-sidebar-solid.svg" width="30" alt="close-sidebar-solid"> | [close-sidebar-solid](./src/icons/CloseSidebarSolid.tsx) |
 | <img src="./src/raw/cloud-arrow-up-outline.svg" width="30" alt="cloud-arrow-up-outline"> | [cloud-arrow-up-outline](./src/icons/CloudArrowUpOutline.tsx) |
 | <img src="./src/raw/cloud-arrow-up-solid.svg" width="30" alt="cloud-arrow-up-solid"> | [cloud-arrow-up-solid](./src/icons/CloudArrowUpSolid.tsx) |

@@ -84,6 +84,7 @@ import BoothCurtainOutline from './BoothCurtainOutline';
 import BoothCurtainSolid from './BoothCurtainSolid';
 import BowlFoodOutline from './BowlFoodOutline';
 import BowlFoodSolid from './BowlFoodSolid';
+import BowlRiceOutline from './BowlRiceOutline';
 import BowlRiceSolid from './BowlRiceSolid';
 import BrainOutline from './BrainOutline';
 import BrainSolid from './BrainSolid';
@@ -115,16 +116,20 @@ import CameraPhotoOutline from './CameraPhotoOutline';
 import CameraPhotoSolid from './CameraPhotoSolid';
 import CandyCaneOutline from './CandyCaneOutline';
 import CandyCaneSolid from './CandyCaneSolid';
+import CaptionOutline from './CaptionOutline';
 import CaptionSolid from './CaptionSolid';
+import CaretDownOutline from './CaretDownOutline';
 import CaretDownSolid from './CaretDownSolid';
 import CaretLeftOutline from './CaretLeftOutline';
 import CaretLeftSolid from './CaretLeftSolid';
+import CaretRightOutline from './CaretRightOutline';
 import CaretRightSolid from './CaretRightSolid';
 import CaretSortOutline from './CaretSortOutline';
 import CaretSortSolid from './CaretSortSolid';
 import CaretUpOutline from './CaretUpOutline';
 import CaretUpSolid from './CaretUpSolid';
 import CarrotOutline from './CarrotOutline';
+import CarrotSolid from './CarrotSolid'
 import CartOutline from './CartOutline';
 import CartPlusAltOutline from './CartPlusAltOutline';
 import CartPlusOutline from './CartPlusOutline';
@@ -147,6 +152,8 @@ import CheckCircleOutline from './CheckCircleOutline';
 import CheckCircleSolid from './CheckCircleSolid';
 import CheckOutline from './CheckOutline';
 import CheckPlusCircleSolid from './CheckPlusCircleSolid';
+import CheeseOutline from './CheeseOutline';
+import CheeseSolid from './CheeseSolid';
 import ChevronDoubleDownOutline from './ChevronDoubleDownOutline';
 import ChevronDoubleLeftOutline from './ChevronDoubleLeftOutline';
 import ChevronDoubleRightOutline from './ChevronDoubleRightOutline';
@@ -161,8 +168,11 @@ import CircleMinusSolid from './CircleMinusSolid';
 import CirclePauseSolid from './CirclePauseSolid';
 import CirclePlusOutline from './CirclePlusOutline';
 import CirclePlusSolid from './CirclePlusSolid';
+import ClapperboardPlaySolid from './ClapperboardPlaySolid';
 import ClipboardCheckOutline from './ClipboardCheckOutline';
 import ClipboardCheckSolid from './ClipboardCheckSolid';
+import ClipboardCleanSolid from './ClipboardCleanSolid';
+import ClipboardListSolid from './ClipboardListSolid';
 import ClipboardOutline from './ClipboardOutline';
 import ClipboardSolid from './ClipboardSolid';
 import ClockArrowOutline from './ClockArrowOutline';
@@ -170,6 +180,7 @@ import ClockOutline from './ClockOutline';
 import ClockSolid from './ClockSolid';
 import CloseCircleOutline from './CloseCircleOutline';
 import CloseCircleSolid from './CloseCircleSolid';
+import CloseSidebarAltOutline from './CloseSidebarAltOutline';
 import CloseSidebarSolid from './CloseSidebarSolid';
 import CloudArrowUpOutline from './CloudArrowUpOutline';
 import CloudArrowUpSolid from './CloudArrowUpSolid';
@@ -567,6 +578,7 @@ export {
   BoothCurtainSolid,
   BowlFoodOutline,
   BowlFoodSolid,
+  BowlRiceOutline,
   BowlRiceSolid,
   BrainOutline,
   BrainSolid,
@@ -598,16 +610,20 @@ export {
   CameraPhotoSolid,
   CandyCaneOutline,
   CandyCaneSolid,
+  CaptionOutline,
   CaptionSolid,
+  CaretDownOutline,
   CaretDownSolid,
   CaretLeftOutline,
   CaretLeftSolid,
+  CaretRightOutline,
   CaretRightSolid,
   CaretSortOutline,
   CaretSortSolid,
   CaretUpOutline,
   CaretUpSolid,
   CarrotOutline,
+  CarrotSolid,
   CartOutline,
   CartPlusAltOutline,
   CartPlusOutline,
@@ -630,6 +646,8 @@ export {
   CheckCircleSolid,
   CheckOutline,
   CheckPlusCircleSolid,
+  CheeseOutline,
+  CheeseSolid,
   ChevronDoubleDownOutline,
   ChevronDoubleLeftOutline,
   ChevronDoubleRightOutline,
@@ -644,8 +662,11 @@ export {
   CirclePauseSolid,
   CirclePlusOutline,
   CirclePlusSolid,
-  ClipboardCheckSolid,
+  ClapperboardPlaySolid,
   ClipboardCheckOutline,
+  ClipboardCheckSolid,
+  ClipboardCleanSolid,
+  ClipboardListSolid,
   ClipboardOutline,
   ClipboardSolid,
   ClockArrowOutline,
@@ -653,6 +674,7 @@ export {
   ClockSolid,
   CloseCircleOutline,
   CloseCircleSolid,
+  CloseSidebarAltOutline,
   CloseSidebarSolid,
   CloudArrowUpOutline,
   CloudArrowUpSolid,
