@@ -166,6 +166,7 @@ import ChevronSortOutline from './ChevronSortOutline';
 import ChevronUpOutline from './ChevronUpOutline';
 import CircleMinusOutline from './CircleMinusOutline';
 import CircleMinusSolid from './CircleMinusSolid';
+import CirclePauseOutline from './CirclePauseOutline';
 import CirclePauseSolid from './CirclePauseSolid';
 import CirclePlusOutline from './CirclePlusOutline';
 import CirclePlusSolid from './CirclePlusSolid';
@@ -663,6 +664,7 @@ export {
   ChevronUpOutline,
   CircleMinusOutline,
   CircleMinusSolid,
+  CirclePauseOutline,
   CirclePauseSolid,
   CirclePlusOutline,
   CirclePlusSolid,
