@@ -221,6 +221,7 @@ export default Avatar;
 | <img src="./src/raw/chalkboard-user-outline.svg" width="30" alt="chalkboard-user-outline"> | [chalkboard-user-outline](./src/icons/ChalkboardUserOutline.tsx) |
 | <img src="./src/raw/chalkboard-user-solid.svg" width="30" alt="chalkboard-user-solid"> | [chalkboard-user-solid](./src/icons/ChalkboardUserSolid.tsx) |
 | <img src="./src/raw/champagne-glasses-outline.svg" width="30" alt="champagne-glasses-outline"> | [champagne-glasses-outline](./src/icons/ChampagneGlassesOutline.tsx) |
+| <img src="./src/raw/champagne-glasses-solid.svg" width="30" alt="champagne-glasses-solid"> | [champagne-glasses-solid](./src/icons/ChampagneGlassesSolid.tsx) |
 | <img src="./src/raw/chart-line-down-outline.svg" width="30" alt="chart-line-down-outline"> | [chart-line-down-outline](./src/icons/ChartLineDownOutline.tsx) |
 | <img src="./src/raw/chart-line-up-outline.svg" width="30" alt="chart-line-up-outline"> | [chart-line-up-outline](./src/icons/ChartLineUpOutline.tsx) |
 | <img src="./src/raw/chart-mixed-dollar-solid.svg" width="30" alt="chart-mixed-dollar-solid"> | [chart-mixed-dollar-solid](./src/icons/ChartMixedDollarSolid.tsx) |
