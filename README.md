@@ -261,8 +261,8 @@ export default Avatar;
 | <img src="./src/raw/close-circle-outline.svg" width="30" alt="close-circle-outline"> | [close-circle-outline](./src/icons/CloseCircleOutline.tsx) |
 | <img src="./src/raw/close-circle-solid.svg" width="30" alt="close-circle-solid"> | [close-circle-solid](./src/icons/CloseCircleSolid.tsx) |
 | <img src="./src/raw/close-sidebar-alt-outline.svg" width="30" alt="close-sidebar-alt-outline"> | [close-sidebar-alt-outline](./src/icons/CloseSidebarAltOutline.tsx) |
+| <img src="./src/raw/close-sidebar-alt-solid.svg" width="30" alt="close-sidebar-alt-solid"> | [close-sidebar-alt-solid](./src/icons/CloseSidebarAltSolid.tsx) |
 | <img src="./src/raw/close-sidebar-outline.svg" width="30" alt="close-sidebar-outline"> | [close-sidebar-outline](./src/icons/CloseSidebarOutline.tsx) |
-| <img src="./src/raw/close-sidebar-solid.svg" width="30" alt="close-sidebar-solid"> | [close-sidebar-solid](./src/icons/CloseSidebarSolid.tsx) |
 | <img src="./src/raw/close-sidebar-solid.svg" width="30" alt="close-sidebar-solid"> | [close-sidebar-solid](./src/icons/CloseSidebarSolid.tsx) |
 | <img src="./src/raw/cloud-arrow-up-outline.svg" width="30" alt="cloud-arrow-up-outline"> | [cloud-arrow-up-outline](./src/icons/CloudArrowUpOutline.tsx) |
 | <img src="./src/raw/cloud-arrow-up-solid.svg" width="30" alt="cloud-arrow-up-solid"> | [cloud-arrow-up-solid](./src/icons/CloudArrowUpSolid.tsx) |
