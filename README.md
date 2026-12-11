@@ -263,6 +263,7 @@ export default Avatar;
 | <img src="./src/raw/close-sidebar-alt-outline.svg" width="30" alt="close-sidebar-alt-outline"> | [close-sidebar-alt-outline](./src/icons/CloseSidebarAltOutline.tsx) |
 | <img src="./src/raw/close-sidebar-outline.svg" width="30" alt="close-sidebar-outline"> | [close-sidebar-outline](./src/icons/CloseSidebarOutline.tsx) |
 | <img src="./src/raw/close-sidebar-solid.svg" width="30" alt="close-sidebar-solid"> | [close-sidebar-solid](./src/icons/CloseSidebarSolid.tsx) |
+| <img src="./src/raw/close-sidebar-solid.svg" width="30" alt="close-sidebar-solid"> | [close-sidebar-solid](./src/icons/CloseSidebarSolid.tsx) |
 | <img src="./src/raw/cloud-arrow-up-outline.svg" width="30" alt="cloud-arrow-up-outline"> | [cloud-arrow-up-outline](./src/icons/CloudArrowUpOutline.tsx) |
 | <img src="./src/raw/cloud-arrow-up-solid.svg" width="30" alt="cloud-arrow-up-solid"> | [cloud-arrow-up-solid](./src/icons/CloudArrowUpSolid.tsx) |
 | <img src="./src/raw/cloud-meatball-outline.svg" width="30" alt="cloud-meatball-outline"> | [cloud-meatball-outline](./src/icons/CloudMeatballOutline.tsx) |
