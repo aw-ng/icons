@@ -134,6 +134,7 @@ import CartOutline from './CartOutline';
 import CartPlusAltOutline from './CartPlusAltOutline';
 import CartPlusAltSolid from './CartPlusAltSolid';
 import CartPlusOutline from './CartPlusOutline';
+import CartPlusSolid from './CartPlusSolid';
 import CartSolid from './CartSolid';
 import CashRegisterOutline from './CashRegisterOutline';
 import CashSolid from './CashSolid';
@@ -631,6 +632,7 @@ export {
   CartPlusAltOutline,
   CartPlusAltSolid,
   CartPlusOutline,
+  CartPlusSolid,
   CartSolid,
   CashRegisterOutline,
   CashSolid,
