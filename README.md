@@ -217,6 +217,7 @@ export default Avatar;
 | <img src="./src/raw/cart-solid.svg" width="30" alt="cart-solid"> | [cart-solid](./src/icons/CartSolid.tsx) |
 | <img src="./src/raw/cash-outline.svg" width="30" alt="cash-outline"> | [cash-outline](./src/icons/CashOutline.tsx) |
 | <img src="./src/raw/cash-register-outline.svg" width="30" alt="cash-register-outline"> | [cash-register-outline](./src/icons/CashRegisterOutline.tsx) |
+| <img src="./src/raw/cash-register-solid.svg" width="30" alt="cash-register-solid"> | [cash-register-solid](./src/icons/CashRegisterSolid.tsx) |
 | <img src="./src/raw/cash-solid.svg" width="30" alt="cash-solid"> | [cash-solid](./src/icons/CashSolid.tsx) |
 | <img src="./src/raw/chalkboard-outline.svg" width="30" alt="chalkboard-outline"> | [chalkboard-outline](./src/icons/ChalkboardOutline.tsx) |
 | <img src="./src/raw/chalkboard-solid.svg" width="30" alt="chalkboard-solid"> | [chalkboard-solid](./src/icons/ChalkboardSolid.tsx) |

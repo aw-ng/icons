@@ -140,6 +140,7 @@ import CartPlusSolid from './CartPlusSolid';
 import CartSolid from './CartSolid';
 import CashOutline from './CashOutline';
 import CashRegisterOutline from './CashRegisterOutline';
+import CashRegisterSolid from './CashRegisterSolid';
 import CashSolid from './CashSolid';
 import ChalkboardOutline from './ChalkboardOutline';
 import ChalkboardSolid from './ChalkboardSolid';
@@ -648,6 +649,7 @@ export {
   CartSolid,
   CashOutline,
   CashRegisterOutline,
+  CashRegisterSolid,
   CashSolid,
   ChalkboardOutline,
   ChalkboardSolid,
