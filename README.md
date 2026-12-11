@@ -107,6 +107,7 @@ export default Avatar;
 | <img src="./src/raw/arrow-left-to-bracket-outline.svg" width="30" alt="arrow-left-to-bracket-outline"> | [arrow-left-to-bracket-outline](./src/icons/ArrowLeftToBracketOutline.tsx) |
 | <img src="./src/raw/arrow-right-alt-outline.svg" width="30" alt="arrow-right-alt-outline"> | [arrow-right-alt-outline](./src/icons/ArrowRightAltOutline.tsx) |
 | <img src="./src/raw/arrow-right-alt-solid.svg" width="30" alt="arrow-right-alt-solid"> | [arrow-right-alt-solid](./src/icons/ArrowRightAltSolid.tsx) |
+| <img src="./src/raw/arrows-repeat-count-outline.svg" width="30" alt="arrows-repeat-count-outline"> | [arrows-repeat-count-outline](./src/icons/ArrowsRepeatCountOutline.tsx) |
 | <img src="./src/raw/arrow-right-outline.svg" width="30" alt="arrow-right-outline"> | [arrow-right-outline](./src/icons/ArrowRightOutline.tsx) |
 | <img src="./src/raw/arrow-right-to-bracket-outline.svg" width="30" alt="arrow-right-to-bracket-outline"> | [arrow-right-to-bracket-outline](./src/icons/ArrowRightToBracketOutline.tsx) |
 | <img src="./src/raw/arrow-sort-letters-outline.svg" width="30" alt="arrow-sort-letters-outline"> | [arrow-sort-letters-outline](./src/icons/ArrowSortLettersOutline.tsx) |
