@@ -262,6 +262,7 @@ export default Avatar;
 | <img src="./src/raw/clock-solid.svg" width="30" alt="clock-solid"> | [clock-solid](./src/icons/ClockSolid.tsx) |
 | <img src="./src/raw/close-circle-outline.svg" width="30" alt="close-circle-outline"> | [close-circle-outline](./src/icons/CloseCircleOutline.tsx) |
 | <img src="./src/raw/close-circle-solid.svg" width="30" alt="close-circle-solid"> | [close-circle-solid](./src/icons/CloseCircleSolid.tsx) |
+| <img src="./src/raw/close-outline.svg" width="30" alt="close-outline"> | [close-outline](./src/icons/CloseOutline.tsx) |
 | <img src="./src/raw/close-sidebar-alt-outline.svg" width="30" alt="close-sidebar-alt-outline"> | [close-sidebar-alt-outline](./src/icons/CloseSidebarAltOutline.tsx) |
 | <img src="./src/raw/close-sidebar-outline.svg" width="30" alt="close-sidebar-outline"> | [close-sidebar-outline](./src/icons/CloseSidebarOutline.tsx) |
 | <img src="./src/raw/close-sidebar-solid.svg" width="30" alt="close-sidebar-solid"> | [close-sidebar-solid](./src/icons/CloseSidebarSolid.tsx) |
