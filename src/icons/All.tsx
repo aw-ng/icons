@@ -45,6 +45,7 @@ import AtomOutline from './AtomOutline';
 import AwardOutline from './AwardOutline';
 import AwardSolid from './AwardSolid';
 import AwsSolid from './AwsSolid';
+import BackwardStepOutline from './BackwardStepOutline';
 import BackwardStepSolid from './BackwardStepSolid';
 import BaconOutline from './BaconOutline';
 import BaconSolid from './BaconSolid';
@@ -545,6 +546,7 @@ export {
   AwardOutline,
   AwardSolid,
   AwsSolid,
+  BackwardStepOutline,
   BackwardStepSolid,
   BaconOutline,
   BaconSolid,

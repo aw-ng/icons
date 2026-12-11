@@ -122,6 +122,7 @@ export default Avatar;
 | <img src="./src/raw/award-outline.svg" width="30" alt="award-outline"> | [award-outline](./src/icons/AwardOutline.tsx) |
 | <img src="./src/raw/award-solid.svg" width="30" alt="award-solid"> | [award-solid](./src/icons/AwardSolid.tsx) |
 | <img src="./src/raw/aws-solid.svg" width="30" alt="aws-solid"> | [aws-solid](./src/icons/AwsSolid.tsx) |
+| <img src="./src/raw/backward-step-outline.svg" width="30" alt="backward-step-outline"> | [backward-step-outline](./src/icons/BackwardStepOutline.tsx) |
 | <img src="./src/raw/backward-step-solid.svg" width="30" alt="backward-step-solid"> | [backward-step-solid](./src/icons/BackwardStepSolid.tsx) |
 | <img src="./src/raw/bacon-outline.svg" width="30" alt="bacon-outline"> | [bacon-outline](./src/icons/BaconOutline.tsx) |
 | <img src="./src/raw/bacon-solid.svg" width="30" alt="bacon-solid"> | [bacon-solid](./src/icons/BaconSolid.tsx) |
