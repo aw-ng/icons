@@ -278,6 +278,7 @@ export default Avatar;
 | <img src="./src/raw/code-pull-request-solid.svg" width="30" alt="code-pull-request-solid"> | [code-pull-request-solid](./src/icons/CodePullRequestSolid.tsx) |
 | <img src="./src/raw/cog-outline.svg" width="30" alt="cog-outline"> | [cog-outline](./src/icons/CogOutline.tsx) |
 | <img src="./src/raw/cog-solid.svg" width="30" alt="cog-solid"> | [cog-solid](./src/icons/CogSolid.tsx) |
+| <img src="./src/raw/column-solid.svg" width="30" alt="column-solid"> | [column-solid](./src/icons/ColumnSolid.tsx) |
 | <img src="./src/raw/computer-speaker-outline.svg" width="30" alt="computer-speaker-outline"> | [computer-speaker-outline](./src/icons/ComputerSpeakerOutline.tsx) |
 | <img src="./src/raw/computer-speaker-solid.svg" width="30" alt="computer-speaker-solid"> | [computer-speaker-solid](./src/icons/ComputerSpeakerSolid.tsx) |
 | <img src="./src/raw/credit-card-outline.svg" width="30" alt="credit-card-outline"> | [credit-card-outline](./src/icons/CreditCardOutline.tsx) |
