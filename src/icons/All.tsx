@@ -33,6 +33,7 @@ import ArrowRightAltSolid from './ArrowRightAltSolid';
 import ArrowRightOutline from './ArrowRightOutline';
 import ArrowRightToBracketOutline from './ArrowRightToBracketOutline';
 import ArrowSortLettersOutline from './ArrowSortLettersOutline';
+import ArrowsRepeatCountOutline from './ArrowsRepeatCountOutline';
 import ArrowsRepeatOutline from './ArrowsRepeatOutline';
 import ArrowUpDownOutline from './ArrowUpDownOutline';
 import ArrowUpFromBracketOutline from './ArrowUpFromBracketOutline';
@@ -531,6 +532,7 @@ export {
   ArrowRightOutline,
   ArrowRightToBracketOutline,
   ArrowSortLettersOutline,
+  ArrowsRepeatCountOutline,
   ArrowsRepeatOutline,
   ArrowUpDownOutline,
   ArrowUpFromBracketOutline,
