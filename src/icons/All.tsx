@@ -209,6 +209,7 @@ import CogOutline from './CogOutline';
 import CogSolid from './CogSolid';
 import ColumnOutline from './ColumnOutline';
 import ColumnSolid from './ColumnSolid';
+import CommandOutline from './CommandOutline';
 import CompressOutline from './CompressOutline';
 import ComputerSpeakerOutline from './ComputerSpeakerOutline';
 import ComputerSpeakerSolid from './ComputerSpeakerSolid';
@@ -718,6 +719,7 @@ export {
   CogSolid,
   ColumnOutline,
   ColumnSolid,
+  CommandOutline,
   CompressOutline,
   ComputerSpeakerOutline,
   ComputerSpeakerSolid,
