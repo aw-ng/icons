@@ -175,6 +175,7 @@ import CircleMinusSolid from './CircleMinusSolid';
 import CirclePauseSolid from './CirclePauseSolid';
 import CirclePlusOutline from './CirclePlusOutline';
 import CirclePlusSolid from './CirclePlusSolid';
+import ClapperboardPlayOutline from './ClapperboardPlayOutline';
 import ClapperboardPlaySolid from './ClapperboardPlaySolid';
 import ClipboardCheckOutline from './ClipboardCheckOutline';
 import ClipboardCheckSolid from './ClipboardCheckSolid';
@@ -683,6 +684,7 @@ export {
   CirclePauseSolid,
   CirclePlusOutline,
   CirclePlusSolid,
+  ClapperboardPlayOutline,
   ClapperboardPlaySolid,
   ClipboardCheckOutline,
   ClipboardCheckSolid,
