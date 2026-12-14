@@ -142,6 +142,7 @@ import CashOutline from './CashOutline';
 import CashRegisterOutline from './CashRegisterOutline';
 import CashRegisterSolid from './CashRegisterSolid';
 import CashSolid from './CashSolid';
+import CellAttributesOutline from './CellAttributesOutline';
 import ChalkboardOutline from './ChalkboardOutline';
 import ChalkboardSolid from './ChalkboardSolid';
 import ChalkboardUserOutline from './ChalkboardUserOutline';
@@ -656,6 +657,7 @@ export {
   CashRegisterOutline,
   CashRegisterSolid,
   CashSolid,
+  CellAttributesOutline,
   ChalkboardOutline,
   ChalkboardSolid,
   ChalkboardUserOutline,
