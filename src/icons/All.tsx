@@ -179,6 +179,7 @@ import ClapperboardPlaySolid from './ClapperboardPlaySolid';
 import ClipboardCheckOutline from './ClipboardCheckOutline';
 import ClipboardCheckSolid from './ClipboardCheckSolid';
 import ClipboardCleanSolid from './ClipboardCleanSolid';
+import ClipboardListOutline from './ClipboardListOutline';
 import ClipboardListSolid from './ClipboardListSolid';
 import ClipboardOutline from './ClipboardOutline';
 import ClipboardSolid from './ClipboardSolid';
@@ -689,6 +690,7 @@ export {
   ClipboardCheckOutline,
   ClipboardCheckSolid,
   ClipboardCleanSolid,
+  ClipboardListOutline,
   ClipboardListSolid,
   ClipboardOutline,
   ClipboardSolid,
