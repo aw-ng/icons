@@ -160,6 +160,7 @@ import ChartPieSolid from './ChartPieSolid';
 import CheckCircleOutline from './CheckCircleOutline';
 import CheckCircleSolid from './CheckCircleSolid';
 import CheckOutline from './CheckOutline';
+import CheckPlusCircleOutline from './CheckPlusCircleOutline';
 import CheckPlusCircleSolid from './CheckPlusCircleSolid';
 import CheeseOutline from './CheeseOutline';
 import CheeseSolid from './CheeseSolid';
@@ -675,6 +676,7 @@ export {
   CheckCircleOutline,
   CheckCircleSolid,
   CheckOutline,
+  CheckPlusCircleOutline,
   CheckPlusCircleSolid,
   CheeseOutline,
   CheeseSolid,

@@ -237,6 +237,7 @@ export default Avatar;
 | <img src="./src/raw/check-circle-outline.svg" width="30" alt="check-circle-outline"> | [check-circle-outline](./src/icons/CheckCircleoutline.tsx) |
 | <img src="./src/raw/check-circle-solid.svg" width="30" alt="check-circle-solid"> | [check-circle-solid](./src/icons/CheckCircleSolid.tsx) |
 | <img src="./src/raw/check-outline.svg" width="30" alt="check-outline"> | [check-outline](./src/icons/CheckOutline.tsx) |
+| <img src="./src/raw/check-plus-circle-outline.svg" width="30" alt="check-plus-circle-outline"> | [check-plus-circle-outline](./src/icons/CheckPlusCircleOutline.tsx) |
 | <img src="./src/raw/check-plus-circle-solid.svg" width="30" alt="check-plus-circle-solid"> | [check-plus-circle-solid](./src/icons/CheckPlusCircleSolid.tsx) |
 | <img src="./src/raw/cheese-outline.svg" width="30" alt="cheese-outline"> | [cheese-outline](./src/icons/CheeseOutline.tsx) |
 | <img src="./src/raw/cheese-solid.svg" width="30" alt="cheese-solid"> | [cheese-solid](./src/icons/CheeseSolid.tsx) |
