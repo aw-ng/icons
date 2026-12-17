@@ -33,6 +33,8 @@ import ArrowRightAltSolid from './ArrowRightAltSolid';
 import ArrowRightOutline from './ArrowRightOutline';
 import ArrowRightToBracketOutline from './ArrowRightToBracketOutline';
 import ArrowSortLettersOutline from './ArrowSortLettersOutline';
+import ArrowsRepeatCountOutline from './ArrowsRepeatCountOutline';
+import ArrowsRepeatOutline from './ArrowsRepeatOutline';
 import ArrowUpDownOutline from './ArrowUpDownOutline';
 import ArrowUpFromBracketOutline from './ArrowUpFromBracketOutline';
 import ArrowUpOutline from './ArrowUpOutline';
@@ -42,19 +44,36 @@ import ArrowUpRightFromSquareSolid from './ArrowUpRightFromSquareSolid';
 import AtomOutline from './AtomOutline';
 import AwardOutline from './AwardOutline';
 import AwardSolid from './AwardSolid';
+import AwsSolid from './AwsSolid';
+import BackwardStepOutline from './BackwardStepOutline';
 import BackwardStepSolid from './BackwardStepSolid';
+import BaconOutline from './BaconOutline';
+import BaconSolid from './BaconSolid';
 import BadgeCheckOutline from './BadgeCheckOutline';
 import BadgeCheckSolid from './BadgeCheckSolid';
 import BanOutline from './BanOutline';
+import BarcodeOutline from './BarcodeOutline';
 import BarsFromLeftOutline from './BarsFromLeftOutline';
 import BarsOutline from './BarsOutline';
 import BatteryFullOutline from './BatteryFullOutline';
 import BatteryFullSolid from './BatteryFullSolid';
+import BedOutline from './BedOutline';
+import BedSolid from './BedSolid';
+import BeerMugEmptyOutline from './BeerMugEmptyOutline';
+import BeerMugEmptySolid from './BeerMugEmptySolid';
+import BellActiveAltOutline from './BellActiveAltOutline';
+import BellActiveAltSolid from './BellActiveAltSolid';
 import BellActiveOutline from './BellActiveOutline';
 import BellActiveSolid from './BellActiveSolid';
 import BellOutline from './BellOutline';
+import BellRingOutline from './BellRingOutline';
+import BellRingSolid from './BellRingSolid';
 import BellSolid from './BellSolid';
 import BitcoinSolid from './BitcoinSolid';
+import BlenderPhoneOutline from './BlenderPhoneOutline';
+import BlenderPhoneSolid from './BlenderPhoneSolid';
+import BoneOutline from './BoneOutline';
+import BoneSolid from './BoneSolid';
 import BookmarkOutline from './BookmarkOutline';
 import BookmarkSolid from './BookmarkSolid';
 import BookOpenOutline from './BookOpenOutline';
@@ -63,6 +82,16 @@ import BookOpenReaderSolid from './BookOpenReaderSolid';
 import BookOpenSolid from './BookOpenSolid';
 import BookOutline from './BookOutline';
 import BookSolid from './BookSolid';
+import BoothCurtainOutline from './BoothCurtainOutline';
+import BoothCurtainSolid from './BoothCurtainSolid';
+import BowlFoodOutline from './BowlFoodOutline';
+import BowlFoodSolid from './BowlFoodSolid';
+import BowlRiceOutline from './BowlRiceOutline';
+import BowlRiceSolid from './BowlRiceSolid';
+import BrainOutline from './BrainOutline';
+import BrainSolid from './BrainSolid';
+import BreadSliceOutline from './BreadSliceOutline';
+import BreadSliceSolid from './BreadSliceSolid';
 import BriefcaseOutline from './BriefcaseOutline';
 import BriefcaseSolid from './BriefcaseSolid';
 import BugOutline from './BugOutline';
@@ -71,6 +100,10 @@ import BuildingOutline from './BuildingOutline';
 import BuildingSolid from './BuildingSolid';
 import BullhornOutline from './BullhornOutline';
 import BullhornSolid from './BullhornSolid';
+import BurgerOutline from './BurgerOutline';
+import BurgerSolid from './BurgerSolid';
+import CakeCandlesOutline from './CakeCandlesOutline';
+import CakeCandlesSolid from './CakeCandlesSolid';
 import CalendarEditOutline from './CalendarEditOutline';
 import CalendarEditSolid from './CalendarEditSolid';
 import CalendarMonthOutline from './CalendarMonthOutline';
@@ -83,21 +116,54 @@ import CameraPhoneOutline from './CameraPhoneOutline';
 import CameraPhoneSolid from './CameraPhoneSolid';
 import CameraPhotoOutline from './CameraPhotoOutline';
 import CameraPhotoSolid from './CameraPhotoSolid';
+import CandyCaneOutline from './CandyCaneOutline';
+import CandyCaneSolid from './CandyCaneSolid';
+import CaptionOutline from './CaptionOutline';
+import CaptionSolid from './CaptionSolid';
+import CaretDownOutline from './CaretDownOutline';
 import CaretDownSolid from './CaretDownSolid';
+import CaretLeftOutline from './CaretLeftOutline';
 import CaretLeftSolid from './CaretLeftSolid';
+import CaretRightOutline from './CaretRightOutline';
 import CaretRightSolid from './CaretRightSolid';
 import CaretSortOutline from './CaretSortOutline';
 import CaretSortSolid from './CaretSortSolid';
+import CaretUpOutline from './CaretUpOutline';
 import CaretUpSolid from './CaretUpSolid';
+import CarrotOutline from './CarrotOutline';
+import CarrotSolid from './CarrotSolid'
+import CartOutline from './CartOutline';
+import CartPlusAltOutline from './CartPlusAltOutline';
+import CartPlusAltSolid from './CartPlusAltSolid';
+import CartPlusOutline from './CartPlusOutline';
+import CartPlusSolid from './CartPlusSolid';
+import CartSolid from './CartSolid';
+import CashOutline from './CashOutline';
+import CashRegisterOutline from './CashRegisterOutline';
+import CashRegisterSolid from './CashRegisterSolid';
+import CashSolid from './CashSolid';
+import CellAttributesOutline from './CellAttributesOutline';
+import ChalkboardOutline from './ChalkboardOutline';
+import ChalkboardSolid from './ChalkboardSolid';
+import ChalkboardUserOutline from './ChalkboardUserOutline';
+import ChalkboardUserSolid from './ChalkboardUserSolid';
+import ChampagneGlassesOutline from './ChampagneGlassesOutline';
+import ChampagneGlassesSolid from './ChampagneGlassesSolid';
+import ChartLineDownOutline from './ChartLineDownOutline';
 import ChartLineUpOutline from './ChartLineUpOutline';
+import ChartMixedDollarOutline from './ChartMixedDollarOutline';
 import ChartMixedDollarSolid from './ChartMixedDollarSolid';
+import ChartMixedOutline from './ChartMixedOutline';
 import ChartOutline from './ChartOutline';
 import ChartPieOutline from './ChartPieOutline';
 import ChartPieSolid from './ChartPieSolid';
 import CheckCircleOutline from './CheckCircleOutline';
 import CheckCircleSolid from './CheckCircleSolid';
 import CheckOutline from './CheckOutline';
+import CheckPlusCircleOutline from './CheckPlusCircleOutline';
 import CheckPlusCircleSolid from './CheckPlusCircleSolid';
+import CheeseOutline from './CheeseOutline';
+import CheeseSolid from './CheeseSolid';
 import ChevronDoubleDownOutline from './ChevronDoubleDownOutline';
 import ChevronDoubleLeftOutline from './ChevronDoubleLeftOutline';
 import ChevronDoubleRightOutline from './ChevronDoubleRightOutline';
@@ -107,11 +173,20 @@ import ChevronLeftOutline from './ChevronLeftOutline';
 import ChevronRightOutline from './ChevronRightOutline';
 import ChevronSortOutline from './ChevronSortOutline';
 import ChevronUpOutline from './ChevronUpOutline';
+import CircleMinusOutline from './CircleMinusOutline';
 import CircleMinusSolid from './CircleMinusSolid';
+import CirclePauseOutline from './CirclePauseOutline';
+import CirclePauseSolid from './CirclePauseSolid';
 import CirclePlusOutline from './CirclePlusOutline';
 import CirclePlusSolid from './CirclePlusSolid';
+import ClapperboardPlayOutline from './ClapperboardPlayOutline';
+import ClapperboardPlaySolid from './ClapperboardPlaySolid';
 import ClipboardCheckOutline from './ClipboardCheckOutline';
 import ClipboardCheckSolid from './ClipboardCheckSolid';
+import ClipboardCleanOutline from './ClipboardCleanOutline';
+import ClipboardCleanSolid from './ClipboardCleanSolid';
+import ClipboardListOutline from './ClipboardListOutline';
+import ClipboardListSolid from './ClipboardListSolid';
 import ClipboardOutline from './ClipboardOutline';
 import ClipboardSolid from './ClipboardSolid';
 import ClockArrowOutline from './ClockArrowOutline';
@@ -119,6 +194,10 @@ import ClockOutline from './ClockOutline';
 import ClockSolid from './ClockSolid';
 import CloseCircleOutline from './CloseCircleOutline';
 import CloseCircleSolid from './CloseCircleSolid';
+import CloseOutline from './CloseOutline';
+import CloseSidebarAltOutline from './CloseSidebarAltOutline';
+import CloseSidebarAltSolid from './CloseSidebarAltSolid';
+import CloseSidebarOutline from './CloseSidebarOutline';
 import CloseSidebarSolid from './CloseSidebarSolid';
 import CloudArrowUpOutline from './CloudArrowUpOutline';
 import CloudArrowUpSolid from './CloudArrowUpSolid';
@@ -126,6 +205,7 @@ import CloudMeatballOutline from './CloudMeatballOutline';
 import CloudMeatballSolid from './CloudMeatballSolid';
 import CodeBranchOutline from './CodeBranchOutline';
 import CodeBranchSolid from './CodeBranchSolid';
+import CodeForkOutline from './CodeForkOutline';
 import CodeForkSolid from './CodeForkSolid';
 import CodeMergeOutline from './CodeMergeOutline';
 import CodeMergeSolid from './CodeMergeSolid';
@@ -134,12 +214,22 @@ import CodePullRequestOutline from './CodePullRequestOutline';
 import CodePullRequestSolid from './CodePullRequestSolid';
 import CogOutline from './CogOutline';
 import CogSolid from './CogSolid';
+import ColumnOutline from './ColumnOutline';
+import ColumnSolid from './ColumnSolid';
+import CommandOutline from './CommandOutline';
+import CompressOutline from './CompressOutline';
+import ComputerSpeakerOutline from './ComputerSpeakerOutline';
+import ComputerSpeakerSolid from './ComputerSpeakerSolid';
 import CreditCardOutline from './CreditCardOutline';
 import CreditCardSolid from './CreditCardSolid';
+import CssSolid from './CssSolid';
 import CubeSolid from './CubeSolid';
 import CubesStackedOutline from './CubesStackedOutline';
 import DatabaseOutline from './DatabaseOutline';
 import DatabaseSolid from './DatabaseSolid';
+import DeleteColumnOutline from './DeleteColumnOutline';
+import DeleteRowOutline from './DeleteRowOutline';
+import DeleteTableOutline from './DeleteTableOutline';
 import DesktopPcOutline from './DesktopPcOutline';
 import DesktopPcSolid from './DesktopPcSolid';
 import DeviceMobileOutline from './DeviceMobileOutline';
@@ -198,6 +288,7 @@ import FileMusicOutline from './FileMusicOutline';
 import FileMusicSolid from './FileMusicSolid';
 import FilePdfOutline from './FilePdfOutline';
 import FilePdfSolid from './FilePdfSolid';
+import FilePptSolid from './FilePptSolid';
 import FileSearchOutline from './FileSearchOutline';
 import FileVideoOutline from './FileVideoOutline';
 import FileVideoSolid from './FileVideoSolid';
@@ -216,6 +307,7 @@ import FloppyDiskSolid from './FloppyDiskSolid';
 import FolderOpenOutline from './FolderOpenOutline';
 import FolderOpenSolid from './FolderOpenSolid';
 import FolderOutline from './FolderOutline';
+import FolderPlusSolid from './FolderPlusSolid';
 import FolderSolid from './FolderSolid';
 import FontColorAltSolid from './FontColorAltSolid';
 import ForwardOutline from './ForwardOutline';
@@ -243,21 +335,33 @@ import HourglassOutline from './HourglassOutline';
 import HourglassSolid from './HourglassSolid';
 import ImageOutline from './ImageOutline';
 import ImageSolid from './ImageSolid';
+import InboxFullOutline from './InboxFullOutline';
 import InboxFullSolid from './InboxFullSolid';
 import InboxOutline from './InboxOutline';
 import InboxSolid from './InboxSolid';
+import IncomingCallOutline from './IncomingCallOutline';
+import IncomingCallSolid from './IncomingCallSolid';
 import IndentOutline from './IndentOutline';
 import IndentSolid from './IndentSolid';
 import InfoCircleOutline from './InfoCircleOutline';
 import InfoCircleSolid from './InfoCircleSolid';
+import InsertRowBeforeOutline from './InsertRowBeforeOutline';
+import InsertRowAfterOutline from './InsertRowAfterOutline';
+import InsertTableAltOutline from './InsertTableAltOutline';
+import InsertTableOutline from './InsertTableOutline';
 import InstagramSolid from './InstagramSolid';
 import KeyboardOutline from './KeyboardOutline';
 import KeyboardSolid from './KeyboardSolid';
 import LanguageOutline from './LanguageOutline';
 import LaptopCodeOutline from './LaptopCodeOutline';
 import LaptopCodeSolid from './LaptopCodeSolid';
+import LaptopFileOutline from './LaptopFileOutline';
+import LaptopFileSolid from './LaptopFileSolid';
+import LaravelSolid from './LaravelSolid';
 import LayersOutline from './LayersOutline';
 import LayersSolid from './LayersSolid';
+import LemonOutline from './LemonOutline';
+import LemonSolid from './LemonSolid';
 import LetterBoldOutline from './LetterBoldOutline';
 import LightbulbSolid from './LightbulbSolid';
 import LightbulbOutline from './LightbulbOutline';
@@ -266,6 +370,7 @@ import LockOpenOutline from './LockOpenOutline';
 import LockOpenSolid from './LockOpenSolid';
 import LockOutline from './LockOutline';
 import LockSolid from './LockSolid';
+import LockTimeOutline from './LockTimeOutline';
 import LockTimeSolid from './LockTimeSolid';
 import MailBoxOutline from './MailBoxOutline';
 import MailBoxSolid from './MailBoxSolid';
@@ -307,10 +412,12 @@ import PrinterOutline from './PrinterOutline';
 import PrinterSolid from './PrinterSolid';
 import QuestionCircleOutline from './QuestionCircleOutline';
 import QuestionCircleSolid from './QuestionCircleSolid';
+import ReactSolid from './ReactSolid';
 import ReceiptOutline from './ReceiptOutline';
 import ReceiptSolid from './ReceiptSolid';
 import RectangleListOutline from './RectangleListOutline';
 import RectangleListSolid from './RectangleListSolid';
+import RedditSolid from './RedditSolid';
 import ReplyAllSolid from './ReplyAllSolid';
 import ReplyOutline from './ReplyOutline';
 import ReplySolid from './ReplySolid';
@@ -318,6 +425,10 @@ import RocketOutline from './RocketOutline';
 import RocketSolid from './RocketSolid';
 import RulerCombinedOutline from './RulerCombinedOutline';
 import RulerCombinedSolid from './RulerCombinedSolid';
+import SalePercentSolid from './SalePercentSolid';
+import SalePercentOutline from './SalePercentOutline';
+import ScaleBalancedOutline from './ScaleBalancedOutline';
+import ScaleBalancedSolid from './ScaleBalancedSolid';
 import SearchOutline from './SearchOutline';
 import SearchSolid from './SearchSolid';
 import ServerOutline from './ServerOutline';
@@ -356,12 +467,21 @@ import ThumbsUpOutline from './ThumbsUpOutline';
 import ThumbsUpSolid from './ThumbsUpSolid';
 import TicketOutline from './TicketOutline';
 import TicketSolid from './TicketSolid';
+import ToggleHeaderCellOutline from './ToggleHeaderCellOutline';
+import ToggleHeaderColumnOutline from './ToggleHeaderColumnOutline';
+import ToolsOutline from './ToolsOutline';
 import TrackingOutline from './TrackingOutline';
 import TrackingSolid from './TrackingSolid';
+import ToggleHeaderRowOutline from './ToggleHeaderRowOutline';
 import TrashBinOutline from './TrashBinOutline';
 import TrashBinSolid from './TrashBinSolid';
+import TruckClockOutline from './TruckClockOutline';
+import TruckClockSolid from './TruckClockSolid';
 import TruckOutline from './TruckOutline';
 import TruckSolid from './TruckSolid';
+import TShirtOutline from './TShirtOutline';
+import TShirtSolid from './TShirtSolid';
+import TwitterSolid from './TwitterSolid';
 import UndoOutline from './UndoOutline';
 import UploadOutline from './UploadOutline';
 import UploadSolid from './UploadSolid';
@@ -430,6 +550,8 @@ export {
   ArrowRightOutline,
   ArrowRightToBracketOutline,
   ArrowSortLettersOutline,
+  ArrowsRepeatCountOutline,
+  ArrowsRepeatOutline,
   ArrowUpDownOutline,
   ArrowUpFromBracketOutline,
   ArrowUpOutline,
@@ -439,19 +561,36 @@ export {
   AtomOutline,
   AwardOutline,
   AwardSolid,
+  AwsSolid,
+  BackwardStepOutline,
   BackwardStepSolid,
+  BaconOutline,
+  BaconSolid,
   BadgeCheckOutline,
   BadgeCheckSolid,
   BanOutline,
+  BarcodeOutline,
   BarsFromLeftOutline,
   BarsOutline,
   BatteryFullOutline,
   BatteryFullSolid,
+  BedOutline,
+  BedSolid,
+  BeerMugEmptyOutline,
+  BeerMugEmptySolid,
+  BellActiveAltOutline,
+  BellActiveAltSolid,
   BellActiveOutline,
   BellActiveSolid,
   BellOutline,
+  BellRingOutline,
+  BellRingSolid,
   BellSolid,
   BitcoinSolid,
+  BlenderPhoneOutline,
+  BlenderPhoneSolid,
+  BoneOutline,
+  BoneSolid,
   BookmarkOutline,
   BookmarkSolid,
   BookOpenOutline,
@@ -460,6 +599,16 @@ export {
   BookOpenSolid,
   BookOutline,
   BookSolid,
+  BoothCurtainOutline,
+  BoothCurtainSolid,
+  BowlFoodOutline,
+  BowlFoodSolid,
+  BowlRiceOutline,
+  BowlRiceSolid,
+  BrainOutline,
+  BrainSolid,
+  BreadSliceOutline,
+  BreadSliceSolid,
   BriefcaseOutline,
   BriefcaseSolid,
   BugOutline,
@@ -468,6 +617,10 @@ export {
   BuildingSolid,
   BullhornOutline,
   BullhornSolid,
+  BurgerOutline,
+  BurgerSolid,
+  CakeCandlesOutline,
+  CakeCandlesSolid,
   CalendarEditOutline,
   CalendarEditSolid,
   CalendarMonthOutline,
@@ -480,21 +633,54 @@ export {
   CameraPhoneSolid,
   CameraPhotoOutline,
   CameraPhotoSolid,
+  CandyCaneOutline,
+  CandyCaneSolid,
+  CaptionOutline,
+  CaptionSolid,
+  CaretDownOutline,
   CaretDownSolid,
+  CaretLeftOutline,
   CaretLeftSolid,
+  CaretRightOutline,
   CaretRightSolid,
   CaretSortOutline,
   CaretSortSolid,
+  CaretUpOutline,
   CaretUpSolid,
+  CarrotOutline,
+  CarrotSolid,
+  CartOutline,
+  CartPlusAltOutline,
+  CartPlusAltSolid,
+  CartPlusOutline,
+  CartPlusSolid,
+  CartSolid,
+  CashOutline,
+  CashRegisterOutline,
+  CashRegisterSolid,
+  CashSolid,
+  CellAttributesOutline,
+  ChalkboardOutline,
+  ChalkboardSolid,
+  ChalkboardUserOutline,
+  ChalkboardUserSolid,
+  ChampagneGlassesOutline,
+  ChampagneGlassesSolid,
+  ChartLineDownOutline,
   ChartLineUpOutline,
+  ChartMixedDollarOutline,
   ChartMixedDollarSolid,
+  ChartMixedOutline,
   ChartOutline,
   ChartPieOutline,
   ChartPieSolid,
   CheckCircleOutline,
   CheckCircleSolid,
   CheckOutline,
+  CheckPlusCircleOutline,
   CheckPlusCircleSolid,
+  CheeseOutline,
+  CheeseSolid,
   ChevronDoubleDownOutline,
   ChevronDoubleLeftOutline,
   ChevronDoubleRightOutline,
@@ -504,11 +690,20 @@ export {
   ChevronRightOutline,
   ChevronSortOutline,
   ChevronUpOutline,
+  CircleMinusOutline,
   CircleMinusSolid,
+  CirclePauseOutline,
+  CirclePauseSolid,
   CirclePlusOutline,
   CirclePlusSolid,
-  ClipboardCheckSolid,
+  ClapperboardPlayOutline,
+  ClapperboardPlaySolid,
   ClipboardCheckOutline,
+  ClipboardCheckSolid,
+  ClipboardCleanOutline,
+  ClipboardCleanSolid,
+  ClipboardListOutline,
+  ClipboardListSolid,
   ClipboardOutline,
   ClipboardSolid,
   ClockArrowOutline,
@@ -516,6 +711,10 @@ export {
   ClockSolid,
   CloseCircleOutline,
   CloseCircleSolid,
+  CloseOutline,
+  CloseSidebarAltOutline,
+  CloseSidebarAltSolid,
+  CloseSidebarOutline,
   CloseSidebarSolid,
   CloudArrowUpOutline,
   CloudArrowUpSolid,
@@ -523,6 +722,7 @@ export {
   CloudMeatballSolid,
   CodeBranchOutline,
   CodeBranchSolid,
+  CodeForkOutline,
   CodeForkSolid,
   CodeMergeOutline,
   CodeMergeSolid,
@@ -531,12 +731,22 @@ export {
   CodePullRequestSolid,
   CogOutline,
   CogSolid,
+  ColumnOutline,
+  ColumnSolid,
+  CommandOutline,
+  CompressOutline,
+  ComputerSpeakerOutline,
+  ComputerSpeakerSolid,
   CreditCardOutline,
   CreditCardSolid,
+  CssSolid,
   CubeSolid,
   CubesStackedOutline,
   DatabaseOutline,
   DatabaseSolid,
+  DeleteColumnOutline,
+  DeleteRowOutline,
+  DeleteTableOutline,
   DesktopPcOutline,
   DesktopPcSolid,
   DeviceMobileOutline,
@@ -595,6 +805,7 @@ export {
   FileMusicSolid,
   FilePdfOutline,
   FilePdfSolid,
+  FilePptSolid,
   FileSearchOutline,
   FileVideoOutline,
   FileVideoSolid,
@@ -613,6 +824,7 @@ export {
   FolderOpenOutline,
   FolderOpenSolid,
   FolderOutline,
+  FolderPlusSolid,
   FolderSolid,
   FontColorAltSolid,
   ForwardOutline,
@@ -640,21 +852,33 @@ export {
   HourglassSolid,
   ImageOutline,
   ImageSolid,
+  InboxFullOutline,
   InboxFullSolid,
   InboxOutline,
   InboxSolid,
+  IncomingCallOutline,
+  IncomingCallSolid,
   IndentOutline,
   IndentSolid,
   InfoCircleOutline,
   InfoCircleSolid,
+  InsertRowBeforeOutline,
+  InsertRowAfterOutline,
+  InsertTableAltOutline,
+  InsertTableOutline,
   InstagramSolid,
   KeyboardOutline,
   KeyboardSolid,
   LanguageOutline,
   LaptopCodeOutline,
   LaptopCodeSolid,
+  LaptopFileOutline,
+  LaptopFileSolid,
+  LaravelSolid,
   LayersOutline,
   LayersSolid,
+  LemonOutline,
+  LemonSolid,
   LetterBoldOutline,
   LightbulbSolid,
   LightbulbOutline,
@@ -663,6 +887,7 @@ export {
   LockOpenSolid,
   LockOutline,
   LockSolid,
+  LockTimeOutline,
   LockTimeSolid,
   MailBoxOutline,
   MailBoxSolid,
@@ -704,10 +929,12 @@ export {
   PrinterOutline,
   QuestionCircleOutline,
   QuestionCircleSolid,
+  ReactSolid,
   ReceiptOutline,
   ReceiptSolid,
   RectangleListOutline,
   RectangleListSolid,
+  RedditSolid,
   ReplyAllSolid,
   ReplyOutline,
   ReplySolid,
@@ -715,6 +942,10 @@ export {
   RocketSolid,
   RulerCombinedOutline,
   RulerCombinedSolid,
+  SalePercentSolid,
+  SalePercentOutline,
+  ScaleBalancedSolid,
+  ScaleBalancedOutline,
   SearchOutline,
   SearchSolid,
   ServerOutline,
@@ -753,12 +984,21 @@ export {
   TableRowSolid,
   TicketOutline,
   TicketSolid,
+  ToggleHeaderCellOutline,
+  ToggleHeaderColumnOutline,
+  ToggleHeaderRowOutline,
+  ToolsOutline,
   TrackingOutline,
   TrackingSolid,
   TrashBinOutline,
   TrashBinSolid,
+  TruckClockOutline,
+  TruckClockSolid,
   TruckOutline,
   TruckSolid,
+  TShirtOutline,
+  TShirtSolid,
+  TwitterSolid,
   UndoOutline,
   UploadOutline,
   UploadSolid,
