@@ -1,6 +1,6 @@
 # icons
 
-A set of reusable icons made for React applications..
+A set of reusable icons made for React applications.
 
 It ships with a reusable **Icon** component for rendering SVG icons consistently across the application. It accepts the `name`, `color`, `size`, `containerStyle`, and `weight` props to customize the icon's appearance and presentation.
 
